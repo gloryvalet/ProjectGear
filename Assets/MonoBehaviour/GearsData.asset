@@ -1,0 +1,1452 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d11c053c8d27503fa629abb0b29280c, type: 3}
+  m_Name: GearsData
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  data:
+  - Id: base_gaers_1
+    Name: Base Gear 1
+    Description: Fill rate +5%
+    Level: 1
+    MergeId: base_gaers_2
+    FillToActive: 0
+    ActiveObjectPath: base_motion_gears_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 5
+    Sell: 1
+    Power: 1
+    WeaponId:
+    FragmentId:
+    VirtualPower: 5
+    MergeTip: Fill rate +10%
+    NewTip: Fill rate +5%
+  - Id: base_gaers_2
+    Name: Base Gear 2
+    Description: Fill rate +10%
+    Level: 2
+    MergeId: base_gaers_3
+    FillToActive: 0
+    ActiveObjectPath: base_motion_gears_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 10
+    Sell: 3
+    Power: 2
+    WeaponId:
+    FragmentId:
+    VirtualPower: 20
+    MergeTip: Fill rate +10%
+    NewTip: Fill rate +10%
+  - Id: base_gaers_3
+    Name: Base Gear 3
+    Description: Fill rate +15%
+    Level: 3
+    MergeId: base_gaers_4
+    FillToActive: 0
+    ActiveObjectPath: base_motion_gears_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 15
+    Sell: 5
+    Power: 3
+    WeaponId:
+    FragmentId:
+    VirtualPower: 45
+    MergeTip: Fill rate +15%
+    NewTip: Fill rate +15%
+  - Id: base_gaers_4
+    Name: Base Gear 4
+    Description: Fill rate +20%
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: base_motion_gears_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 4
+    WeaponId:
+    FragmentId:
+    VirtualPower: 160
+    MergeTip: Fill rate +20%
+    NewTip: Fill rate +20%
+  - Id: core_gears_1
+    Name: Capy Engine 1
+    Description: Fill speed +5
+    Level: 1
+    MergeId: core_gears_2
+    FillToActive: 0
+    ActiveObjectPath: core_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 5
+    Sell: 1
+    Power: 5
+    WeaponId:
+    FragmentId:
+    VirtualPower: 5
+    MergeTip:
+    NewTip:
+  - Id: core_gears_2
+    Name: Capy Engine 2
+    Description: Fill speed +6
+    Level: 2
+    MergeId: core_gears_3
+    FillToActive: 0
+    ActiveObjectPath: core_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 5
+    Sell: 1
+    Power: 6
+    WeaponId:
+    FragmentId:
+    VirtualPower: 10
+    MergeTip:
+    NewTip:
+  - Id: core_gears_3
+    Name: Capy Engine 3
+    Description: Fill speed +7
+    Level: 3
+    MergeId: core_gears_4
+    FillToActive: 0
+    ActiveObjectPath: core_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 10
+    Sell: 3
+    Power: 7
+    WeaponId:
+    FragmentId:
+    VirtualPower: 30
+    MergeTip:
+    NewTip:
+  - Id: core_gears_4
+    Name: Capy Engine 4
+    Description: Fill speed +8
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: core_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 10
+    Sell: 3
+    Power: 8
+    WeaponId:
+    FragmentId:
+    VirtualPower: 40
+    MergeTip:
+    NewTip:
+  - Id: gear_attack_bullet_shooter_1
+    Name: Rapid Bullet 1
+    Description: Fast basic shots
+    Level: 1
+    MergeId: gear_attack_bullet_shooter_2
+    FillToActive: 2
+    ActiveObjectPath: gear_attack_bullet_shooter_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 5
+    Sell: 1
+    Power: 0
+    WeaponId: bullet_shooter_1
+    FragmentId: gear_attack_bullet_shooter
+    VirtualPower: 5
+    MergeTip: Atk +5
+    NewTip: Quick shot pistol
+  - Id: gear_attack_bullet_shooter_2
+    Name: Rapid Bullet 2
+    Description: Faster basic shots
+    Level: 2
+    MergeId: gear_attack_bullet_shooter_3
+    FillToActive: 2
+    ActiveObjectPath: gear_attack_bullet_shooter_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 7
+    Sell: 2
+    Power: 0
+    WeaponId: bullet_shooter_2
+    FragmentId: gear_attack_bullet_shooter
+    VirtualPower: 14
+    MergeTip: Atk +5
+    NewTip: Rapid fire weapon
+  - Id: gear_attack_bullet_shooter_3
+    Name: Rapid Bullet 3
+    Description: Rapid fire shots
+    Level: 3
+    MergeId: gear_attack_bullet_shooter_4
+    FillToActive: 2
+    ActiveObjectPath: gear_attack_bullet_shooter_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 15
+    Sell: 5
+    Power: 0
+    WeaponId: bullet_shooter_3
+    FragmentId: gear_attack_bullet_shooter
+    VirtualPower: 45
+    MergeTip: Atk +10
+    NewTip: High-speed assault gun
+  - Id: gear_attack_bullet_shooter_4
+    Name: Rapid Bullet 4
+    Description: Max speed shooting
+    Level: 4
+    MergeId:
+    FillToActive: 2
+    ActiveObjectPath: gear_attack_bullet_shooter_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 30
+    Sell: 10
+    Power: 0
+    WeaponId: bullet_shooter_4
+    FragmentId: gear_attack_bullet_shooter
+    VirtualPower: 120
+    MergeTip: Atk +10
+    NewTip: Max velocity bullet storm
+  - Id: gear_attack_rocket_launcher_1
+    Name: Blast Rocket 1
+    Description: AoE rocket blast
+    Level: 1
+    MergeId: gear_attack_rocket_launcher_2
+    FillToActive: 50
+    ActiveObjectPath: gear_attack_rocket_launcher_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 5
+    Sell: 1
+    Power: 0
+    WeaponId: rocket_laucher_1
+    FragmentId: gear_attack_rocket_launcher_1
+    VirtualPower: 5
+    MergeTip: Atk +10
+    NewTip: Small blast rocket
+  - Id: gear_attack_rocket_launcher_2
+    Name: Blast Rocket 2
+    Description: Bigger AoE blast
+    Level: 2
+    MergeId: gear_attack_rocket_launcher_3
+    FillToActive: 50
+    ActiveObjectPath: gear_attack_rocket_launcher_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 10
+    Sell: 3
+    Power: 0
+    WeaponId: rocket_laucher_2
+    FragmentId: gear_attack_rocket_launcher_1
+    VirtualPower: 20
+    MergeTip: Atk +10
+    NewTip: Wide impact rocket
+  - Id: gear_attack_rocket_launcher_3
+    Name: Blast Rocket 3
+    Description: Heavy AoE damage
+    Level: 3
+    MergeId: gear_attack_rocket_launcher_4
+    FillToActive: 50
+    ActiveObjectPath: gear_attack_rocket_launcher_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 20
+    Sell: 6
+    Power: 0
+    WeaponId: rocket_laucher_3
+    FragmentId: gear_attack_rocket_launcher_1
+    VirtualPower: 60
+    MergeTip: Atk +10
+    NewTip: Heavy explosive rocket
+  - Id: gear_attack_rocket_launcher_4
+    Name: Blast Rocket 4
+    Description: Massive explosion
+    Level: 4
+    MergeId:
+    FillToActive: 50
+    ActiveObjectPath: gear_attack_rocket_launcher_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0
+    WeaponId: rocket_laucher_4
+    FragmentId: gear_attack_rocket_launcher_1
+    VirtualPower: 160
+    MergeTip: Atk +10
+    NewTip: Devastating mega explosion
+  - Id: gear_attack_ice_slow_1
+    Name: Frost Shard 1
+    Description: Slow nearby enemies
+    Level: 1
+    MergeId: gear_attack_ice_slow_2
+    FillToActive: 30
+    ActiveObjectPath: gear_attack_ice_slow_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 7
+    Sell: 2
+    Power: 0
+    WeaponId: ice_slow_1
+    FragmentId: gear_attack_ice_slow_1
+    VirtualPower: 7
+    MergeTip: Atk +2
+    NewTip: Light frost touch
+  - Id: gear_attack_ice_slow_2
+    Name: Frost Shard 2
+    Description: Stronger slow effect
+    Level: 2
+    MergeId: gear_attack_ice_slow_3
+    FillToActive: 30
+    ActiveObjectPath: gear_attack_ice_slow_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 10
+    Sell: 3
+    Power: 0
+    WeaponId: ice_slow_2
+    FragmentId: gear_attack_ice_slow_1
+    VirtualPower: 20
+    MergeTip: Atk +2
+    NewTip: Chilling slow effect
+  - Id: gear_attack_ice_slow_3
+    Name: Frost Shard 3
+    Description: Wide slow area
+    Level: 3
+    MergeId: gear_attack_ice_slow_4
+    FillToActive: 30
+    ActiveObjectPath: gear_attack_ice_slow_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 20
+    Sell: 6
+    Power: 0
+    WeaponId: ice_slow_3
+    FragmentId: gear_attack_ice_slow_1
+    VirtualPower: 60
+    MergeTip: Atk +2
+    NewTip: Severe freezing impact
+  - Id: gear_attack_ice_slow_4
+    Name: Frost Shard 4
+    Description: Max slow effect
+    Level: 4
+    MergeId:
+    FillToActive: 30
+    ActiveObjectPath: gear_attack_ice_slow_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0
+    WeaponId: ice_slow_4
+    FragmentId: gear_attack_ice_slow_1
+    VirtualPower: 140
+    MergeTip: Atk +3
+    NewTip: Extreme frost control
+  - Id: gear_attack_ice_freeze_1
+    Name: Frozen Core 1
+    Description: Freeze enemies
+    Level: 1
+    MergeId: gear_attack_ice_freeze_2
+    FillToActive: 80
+    ActiveObjectPath: gear_attack_ice_freeze_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0
+    WeaponId: ice_freeze_1
+    FragmentId: gear_attack_ice_freeze_1
+    VirtualPower: 40
+    MergeTip: Atk +1
+    NewTip: Freeze burst
+  - Id: gear_attack_ice_freeze_2
+    Name: Frozen Core 2
+    Description: Longer freeze
+    Level: 2
+    MergeId: gear_attack_ice_freeze_3
+    FillToActive: 80
+    ActiveObjectPath: gear_attack_ice_freeze_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 45
+    Sell: 15
+    Power: 0
+    WeaponId: ice_freeze_2
+    FragmentId: gear_attack_ice_freeze_1
+    VirtualPower: 90
+    MergeTip: Atk +1
+    NewTip: Deep freeze strike
+  - Id: gear_attack_ice_freeze_3
+    Name: Frozen Core 3
+    Description: Freeze multiple
+    Level: 3
+    MergeId: gear_attack_ice_freeze_4
+    FillToActive: 80
+    ActiveObjectPath: gear_attack_ice_freeze_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0
+    WeaponId: ice_freeze_3
+    FragmentId: gear_attack_ice_freeze_1
+    VirtualPower: 210
+    MergeTip: Atk +1
+    NewTip: Solid ice lockdown
+  - Id: gear_attack_ice_freeze_4
+    Name: Frozen Core 4
+    Description: Max freeze time
+    Level: 4
+    MergeId:
+    FillToActive: 80
+    ActiveObjectPath: gear_attack_ice_freeze_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 110
+    Sell: 36
+    Power: 0
+    WeaponId: ice_freeze_4
+    FragmentId: gear_attack_ice_freeze_1
+    VirtualPower: 440
+    MergeTip: Atk +1
+    NewTip: Absolute freeze domain
+  - Id: gear_attack_lightning_1
+    Name: Thunder Strike 1
+    Description: Quick lightning hit
+    Level: 1
+    MergeId: gear_attack_lightning_2
+    FillToActive: 60
+    ActiveObjectPath: gear_attack_lightning_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0
+    WeaponId: lightning_1
+    FragmentId: gear_attack_lightning_1
+    VirtualPower: 40
+    MergeTip: Atk +2
+    NewTip: Swift lightning strike
+  - Id: gear_attack_lightning_2
+    Name: Thunder Strike 2
+    Description: Chain lightning
+    Level: 2
+    MergeId: gear_attack_lightning_3
+    FillToActive: 60
+    ActiveObjectPath: gear_attack_lightning_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 45
+    Sell: 15
+    Power: 0
+    WeaponId: lightning_2
+    FragmentId: gear_attack_lightning_1
+    VirtualPower: 90
+    MergeTip: Atk +2
+    NewTip: Chain lightning surge
+  - Id: gear_attack_lightning_3
+    Name: Thunder Strike 3
+    Description: Strong chain hit
+    Level: 3
+    MergeId: gear_attack_lightning_4
+    FillToActive: 60
+    ActiveObjectPath: gear_attack_lightning_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0
+    WeaponId: lightning_3
+    FragmentId: gear_attack_lightning_1
+    VirtualPower: 210
+    MergeTip: Atk +2
+    NewTip: Intense electric storm
+  - Id: gear_attack_lightning_4
+    Name: Thunder Strike 4
+    Description: Max lightning dmg
+    Level: 4
+    MergeId:
+    FillToActive: 60
+    ActiveObjectPath: gear_attack_lightning_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 110
+    Sell: 36
+    Power: 0
+    WeaponId: lightning_4
+    FragmentId: gear_attack_lightning_1
+    VirtualPower: 440
+    MergeTip: Atk +2
+    NewTip: Maximum thunder damage
+  - Id: gear_attack_fire_1
+    Name: Flame Orb 1
+    Description: Burn over time
+    Level: 1
+    MergeId: gear_attack_fire_2
+    FillToActive: 120
+    ActiveObjectPath: gear_attack_fire_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 45
+    Sell: 15
+    Power: 0
+    WeaponId: fire_1
+    FragmentId: gear_attack_fire_1
+    VirtualPower: 45
+    MergeTip: Atk +10
+    NewTip: Ignite fireball
+  - Id: gear_attack_fire_2
+    Name: Flame Orb 2
+    Description: Stronger burn
+    Level: 2
+    MergeId: gear_attack_fire_3
+    FillToActive: 120
+    ActiveObjectPath: gear_attack_fire_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 60
+    Sell: 20
+    Power: 0
+    WeaponId: fire_2
+    FragmentId: gear_attack_fire_1
+    VirtualPower: 120
+    MergeTip: Atk +10
+    NewTip: Blazing burn
+  - Id: gear_attack_fire_3
+    Name: Flame Orb 3
+    Description: Spread burn
+    Level: 3
+    MergeId: gear_attack_fire_4
+    FillToActive: 120
+    ActiveObjectPath: gear_attack_fire_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 90
+    Sell: 30
+    Power: 0
+    WeaponId: fire_3
+    FragmentId: gear_attack_fire_1
+    VirtualPower: 270
+    MergeTip: Atk +10
+    NewTip: Wildfire spread
+  - Id: gear_attack_fire_4
+    Name: Flame Orb 4
+    Description: Max burn damage
+    Level: 4
+    MergeId:
+    FillToActive: 120
+    ActiveObjectPath: gear_attack_fire_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 150
+    Sell: 50
+    Power: 0
+    WeaponId: fire_4
+    FragmentId: gear_attack_fire_1
+    VirtualPower: 600
+    MergeTip: Atk +10
+    NewTip: Inferno destruction
+  - Id: gear_attack_laser_straight_1
+    Name: Laser Beam 1
+    Description: Straight laser shot
+    Level: 1
+    MergeId: gear_attack_laser_straight_2
+    FillToActive: 220
+    ActiveObjectPath: gear_attack_laser_straight_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 45
+    Sell: 15
+    Power: 0
+    WeaponId: laser_straight_1
+    FragmentId: gear_attack_laser_straight_1
+    VirtualPower: 45
+    MergeTip: Atk +1
+    NewTip: Focused laser shot
+  - Id: gear_attack_laser_straight_2
+    Name: Laser Beam 2
+    Description: Stronger laser
+    Level: 2
+    MergeId: gear_attack_laser_straight_3
+    FillToActive: 220
+    ActiveObjectPath: gear_attack_laser_straight_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 60
+    Sell: 20
+    Power: 0
+    WeaponId: laser_straight_2
+    FragmentId: gear_attack_laser_straight_1
+    VirtualPower: 120
+    MergeTip: Atk +1
+    NewTip: Amplified laser beam
+  - Id: gear_attack_laser_straight_3
+    Name: Laser Beam 3
+    Description: Piercing laser
+    Level: 3
+    MergeId: gear_attack_laser_straight_4
+    FillToActive: 220
+    ActiveObjectPath: gear_attack_laser_straight_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 90
+    Sell: 30
+    Power: 0
+    WeaponId: laser_straight_3
+    FragmentId: gear_attack_laser_straight_1
+    VirtualPower: 270
+    MergeTip: Atk +1
+    NewTip: Piercing energy ray
+  - Id: gear_attack_laser_straight_4
+    Name: Laser Beam 4
+    Description: Max laser power
+    Level: 4
+    MergeId:
+    FillToActive: 220
+    ActiveObjectPath: gear_attack_laser_straight_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 150
+    Sell: 50
+    Power: 0
+    WeaponId: laser_straight_4
+    FragmentId: gear_attack_laser_straight_1
+    VirtualPower: 600
+    MergeTip: Atk +1
+    NewTip: Overcharged laser cannon
+  - Id: gear_attack_laser_auto_1
+    Name: Auto Laser 1
+    Description: Auto target laser
+    Level: 1
+    MergeId: gear_attack_laser_auto_2
+    FillToActive: 320
+    ActiveObjectPath: gear_attack_laser_auto_1
+    GearsType: Attack
+    BuyType: Coin
+    Price: 45
+    Sell: 15
+    Power: 0
+    WeaponId: laser_auto_1
+    FragmentId: gear_attack_laser_auto_1
+    VirtualPower: 45
+    MergeTip: Atk +1
+    NewTip: Auto tracking beam
+  - Id: gear_attack_laser_auto_2
+    Name: Auto Laser 2
+    Description: Faster auto fire
+    Level: 2
+    MergeId: gear_attack_laser_auto_3
+    FillToActive: 320
+    ActiveObjectPath: gear_attack_laser_auto_2
+    GearsType: Attack
+    BuyType: Coin
+    Price: 60
+    Sell: 20
+    Power: 0
+    WeaponId: laser_auto_2
+    FragmentId: gear_attack_laser_auto_1
+    VirtualPower: 120
+    MergeTip: Atk +1
+    NewTip: Rapid auto fire
+  - Id: gear_attack_laser_auto_3
+    Name: Auto Laser 3
+    Description: Multi auto shots
+    Level: 3
+    MergeId: gear_attack_laser_auto_4
+    FillToActive: 320
+    ActiveObjectPath: gear_attack_laser_auto_3
+    GearsType: Attack
+    BuyType: Coin
+    Price: 90
+    Sell: 30
+    Power: 0
+    WeaponId: laser_auto_3
+    FragmentId: gear_attack_laser_auto_1
+    VirtualPower: 270
+    MergeTip: Atk +1
+    NewTip: Multi-target barrage
+  - Id: gear_attack_laser_auto_4
+    Name: Auto Laser 4
+    Description: Max auto fire
+    Level: 4
+    MergeId:
+    FillToActive: 320
+    ActiveObjectPath: gear_attack_laser_auto_4
+    GearsType: Attack
+    BuyType: Coin
+    Price: 150
+    Sell: 50
+    Power: 0
+    WeaponId: laser_auto_4
+    FragmentId: gear_attack_laser_auto_1
+    VirtualPower: 600
+    MergeTip: Atk +1
+    NewTip: Ultimate auto laser
+  - Id: power_element_gear_1
+    Name: Power boost 1
+    Description: Element buff +2%
+    Level: 1
+    MergeId: power_element_gear_2
+    FillToActive: 0
+    ActiveObjectPath: power_element_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: power_element_gear_1
+    VirtualPower: 35
+    MergeTip: Element buff +4%
+    NewTip: Element buff +2%
+  - Id: power_element_gear_2
+    Name: Power boost 2
+    Description: Element buff +4%
+    Level: 2
+    MergeId: power_element_gear_3
+    FillToActive: 0
+    ActiveObjectPath: power_element_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: power_element_gear_1
+    VirtualPower: 80
+    MergeTip: Element buff +4%
+    NewTip: Element buff +4%
+  - Id: power_element_gear_3
+    Name: Power boost 3
+    Description: Element buff +6%
+    Level: 3
+    MergeId: power_element_gear_4
+    FillToActive: 0
+    ActiveObjectPath: power_element_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId: power_element_gear_1
+    VirtualPower: 165
+    MergeTip: Element buff +6%
+    NewTip: Element buff +6%
+  - Id: power_element_gear_4
+    Name: Power boost 4
+    Description: Element buff +8%
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: power_element_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId: power_element_gear_1
+    VirtualPower: 280
+    MergeTip: Element buff +8%
+    NewTip: Element buff +8%
+  - Id: ice_element_gear_1
+    Name: Ice boost 1
+    Description: Freeze +0.1
+    Level: 1
+    MergeId: ice_element_gear_2
+    FillToActive: 0
+    ActiveObjectPath: ice_element_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId:
+    VirtualPower: 35
+    MergeTip: Freeze +0.2
+    NewTip: Freeze +0.1
+  - Id: ice_element_gear_2
+    Name: Ice boost 2
+    Description: Freeze +0.2
+    Level: 2
+    MergeId: ice_element_gear_3
+    FillToActive: 0
+    ActiveObjectPath: ice_element_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId:
+    VirtualPower: 80
+    MergeTip: Freeze +0.2
+    NewTip: Freeze +0.2
+  - Id: ice_element_gear_3
+    Name: Ice boost 3
+    Description: Freeze +0.4
+    Level: 3
+    MergeId: ice_element_gear_4
+    FillToActive: 0
+    ActiveObjectPath: ice_element_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId:
+    VirtualPower: 165
+    MergeTip: Freeze +0.4
+    NewTip: Freeze +0.4
+  - Id: ice_element_gear_4
+    Name: Ice boost 4
+    Description: Freeze +0.8
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: ice_element_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId:
+    VirtualPower: 280
+    MergeTip: Freeze +0.8
+    NewTip: Freeze +0.8
+  - Id: fire_element_gear_1
+    Name: Fire boost 1
+    Description: Burn +0.1
+    Level: 1
+    MergeId: fire_element_gear_2
+    FillToActive: 0
+    ActiveObjectPath: fire_element_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId:
+    VirtualPower: 35
+    MergeTip: Burn +0.2
+    NewTip: Burn +0.1
+  - Id: fire_element_gear_2
+    Name: Fire boost 2
+    Description: Burn +0.2
+    Level: 2
+    MergeId: fire_element_gear_3
+    FillToActive: 0
+    ActiveObjectPath: fire_element_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId:
+    VirtualPower: 80
+    MergeTip: Burn +0.2
+    NewTip: Burn +0.2
+  - Id: fire_element_gear_3
+    Name: Fire boost 3
+    Description: Burn +0.4
+    Level: 3
+    MergeId: fire_element_gear_4
+    FillToActive: 0
+    ActiveObjectPath: fire_element_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId:
+    VirtualPower: 165
+    MergeTip: Burn +0.4
+    NewTip: Burn +0.4
+  - Id: fire_element_gear_4
+    Name: Fire boost 4
+    Description: Burn +0.8
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: fire_element_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId:
+    VirtualPower: 280
+    MergeTip: Burn +0.8
+    NewTip: Burn +0.8
+  - Id: thunder_element_gear_1
+    Name: Thunder boost 1
+    Description: Shock +0.1
+    Level: 1
+    MergeId: thunder_element_gear_2
+    FillToActive: 0
+    ActiveObjectPath: thunder_element_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId:
+    VirtualPower: 35
+    MergeTip: Shock +0.1
+    NewTip: Shock +0.1
+  - Id: thunder_element_gear_2
+    Name: Thunder boost 2
+    Description: Shock +0.2
+    Level: 2
+    MergeId: thunder_element_gear_3
+    FillToActive: 0
+    ActiveObjectPath: thunder_element_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId:
+    VirtualPower: 80
+    MergeTip: Shock +0.2
+    NewTip: Shock +0.2
+  - Id: thunder_element_gear_3
+    Name: Thunder boost 3
+    Description: Shock +0.4
+    Level: 3
+    MergeId: thunder_element_gear_4
+    FillToActive: 0
+    ActiveObjectPath: thunder_element_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId:
+    VirtualPower: 165
+    MergeTip: Shock +0.4
+    NewTip: Shock +0.4
+  - Id: thunder_element_gear_4
+    Name: Thunder boost 4
+    Description: Shock +0.8
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: thunder_element_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId:
+    VirtualPower: 280
+    MergeTip: Shock +0.8
+    NewTip: Shock +0.8
+  - Id: coin_gear_1
+    Name: Gold Maker 1
+    Description: Coin +1
+    Level: 1
+    MergeId: coin_gear_2
+    FillToActive: 500
+    ActiveObjectPath: coin_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: coin_gear_1
+    VirtualPower: 35
+    MergeTip: Coin +2
+    NewTip: Coin +1
+  - Id: coin_gear_2
+    Name: Gold Maker  2
+    Description: Coin +2
+    Level: 1
+    MergeId: coin_gear_3
+    FillToActive: 400
+    ActiveObjectPath: coin_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: coin_gear_1
+    VirtualPower: 40
+    MergeTip: Coin +2
+    NewTip: Coin +2
+  - Id: coin_gear_3
+    Name: Gold Maker  3
+    Description: Coin +4
+    Level: 1
+    MergeId: coin_gear_4
+    FillToActive: 300
+    ActiveObjectPath: coin_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 65
+    Sell: 21
+    Power: 0.4
+    WeaponId:
+    FragmentId: coin_gear_1
+    VirtualPower: 65
+    MergeTip: Coin +4
+    NewTip: Coin +4
+  - Id: coin_gear_4
+    Name: Gold Maker  4
+    Description: Coin +8
+    Level: 2
+    MergeId:
+    FillToActive: 500
+    ActiveObjectPath: coin_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 90
+    Sell: 30
+    Power: 0.8
+    WeaponId:
+    FragmentId: coin_gear_1
+    VirtualPower: 180
+    MergeTip: Coin +8
+    NewTip: Coin +8
+  - Id: overclock_gear_1
+    Name: Overdrive 1
+    Description: Fill speed +5%
+    Level: 1
+    MergeId: overclock_gear_2
+    FillToActive: 500
+    ActiveObjectPath: overclock_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: overclock_gear_1
+    VirtualPower: 35
+    MergeTip: Fill speed +10%
+    NewTip: Fill speed +5%
+  - Id: overclock_gear_2
+    Name: Overdrive 2
+    Description: Fill speed +10%
+    Level: 2
+    MergeId: overclock_gear_3
+    FillToActive: 500
+    ActiveObjectPath: overclock_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: overclock_gear_1
+    VirtualPower: 80
+    MergeTip: Fill speed +10%
+    NewTip: Fill speed +10%
+  - Id: overclock_gear_3
+    Name: Overdrive 3
+    Description: Fill speed +15%
+    Level: 3
+    MergeId: overclock_gear_4
+    FillToActive: 500
+    ActiveObjectPath: overclock_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId: overclock_gear_1
+    VirtualPower: 165
+    MergeTip: Fill speed +15%
+    NewTip: Fill speed +15%
+  - Id: overclock_gear_4
+    Name: Overdrive 4
+    Description: Fill speed +20%
+    Level: 4
+    MergeId:
+    FillToActive: 500
+    ActiveObjectPath: overclock_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId: overclock_gear_1
+    VirtualPower: 280
+    MergeTip: Fill speed +20%
+    NewTip: Fill speed +20%
+  - Id: hexa_resonance_gear_1
+    Name: Multiply 1
+    Description: Multiply rate +2%
+    Level: 1
+    MergeId: hexa_resonance_gear_2
+    FillToActive: 1000
+    ActiveObjectPath: hexa_resonance_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: hexa_resonance_gear_1
+    VirtualPower: 35
+    MergeTip: Multiply rate +3%
+    NewTip: Multiply rate +2%
+  - Id: hexa_resonance_gear_2
+    Name: Multiply 2
+    Description: Multiply rate +3%
+    Level: 2
+    MergeId: hexa_resonance_gear_3
+    FillToActive: 1000
+    ActiveObjectPath: hexa_resonance_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: hexa_resonance_gear_1
+    VirtualPower: 80
+    MergeTip: Multiply rate +3%
+    NewTip: Multiply rate +3%
+  - Id: hexa_resonance_gear_3
+    Name: Multiply 3
+    Description: Multiply rate +4%
+    Level: 3
+    MergeId: hexa_resonance_gear_4
+    FillToActive: 1000
+    ActiveObjectPath: hexa_resonance_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId: hexa_resonance_gear_1
+    VirtualPower: 165
+    MergeTip: Multiply rate +4%
+    NewTip: Multiply rate +4%
+  - Id: hexa_resonance_gear_4
+    Name: Multiply 4
+    Description: Multiply rate +5%
+    Level: 4
+    MergeId:
+    FillToActive: 1000
+    ActiveObjectPath: hexa_resonance_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId: hexa_resonance_gear_1
+    VirtualPower: 280
+    MergeTip: Multiply rate +5%
+    NewTip: Multiply rate +5%
+  - Id: healing_gear_1
+    Name: Healing Pulse 1
+    Description: Heal +1hp
+    Level: 1
+    MergeId: healing_gear_2
+    FillToActive: 200
+    ActiveObjectPath: healing_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: healing_gear_1
+    VirtualPower: 35
+    MergeTip: Heal +2hp
+    NewTip: Heal +1hp
+  - Id: healing_gear_2
+    Name: Healing Pulse 2
+    Description: Heal +2hp
+    Level: 2
+    MergeId: healing_gear_3
+    FillToActive: 200
+    ActiveObjectPath: healing_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: healing_gear_1
+    VirtualPower: 80
+    MergeTip: Heal +2hp
+    NewTip: Heal +2hp
+  - Id: healing_gear_3
+    Name: Healing Pulse 3
+    Description: Heal +4hp
+    Level: 3
+    MergeId: healing_gear_4
+    FillToActive: 200
+    ActiveObjectPath: healing_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId: healing_gear_1
+    VirtualPower: 165
+    MergeTip: Heal +4hp
+    NewTip: Heal +4hp
+  - Id: healing_gear_4
+    Name: Healing Pulse 4
+    Description: Heal +6hp
+    Level: 4
+    MergeId:
+    FillToActive: 200
+    ActiveObjectPath: healing_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.6
+    WeaponId:
+    FragmentId: healing_gear_1
+    VirtualPower: 280
+    MergeTip: Heal +6hp
+    NewTip: Heal +6hp
+  - Id: barrier_gear_1
+    Name: Energy Shield 1
+    Description: Shield +1
+    Level: 1
+    MergeId: barrier_gear_2
+    FillToActive: 200
+    ActiveObjectPath: barrier_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: barrier_gear_1
+    VirtualPower: 35
+    MergeTip: Shield +2
+    NewTip: Shield +1
+  - Id: barrier_gear_2
+    Name: Energy Shield 2
+    Description: Shield +2
+    Level: 2
+    MergeId: barrier_gear_3
+    FillToActive: 200
+    ActiveObjectPath: barrier_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: barrier_gear_1
+    VirtualPower: 80
+    MergeTip: Shield +2
+    NewTip: Shield +2
+  - Id: barrier_gear_3
+    Name: Energy Shield 3
+    Description: Shield +4
+    Level: 3
+    MergeId: barrier_gear_4
+    FillToActive: 200
+    ActiveObjectPath: barrier_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.3
+    WeaponId:
+    FragmentId: barrier_gear_1
+    VirtualPower: 165
+    MergeTip: Shield +4
+    NewTip: Shield +4
+  - Id: barrier_gear_4
+    Name: Energy Shield 4
+    Description: Shield +8
+    Level: 4
+    MergeId:
+    FillToActive: 200
+    ActiveObjectPath: barrier_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.4
+    WeaponId:
+    FragmentId: barrier_gear_1
+    VirtualPower: 280
+    MergeTip: Shield +8
+    NewTip: Shield +8
+  - Id: time_gear_1
+    Name: Time Warp 1
+    Description: Slow foes 5%
+    Level: 1
+    MergeId: time_gear_2
+    FillToActive: 0
+    ActiveObjectPath: time_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: time_gear_1
+    VirtualPower: 35
+    MergeTip: Slow foes 7%
+    NewTip: Slow foes 5%
+  - Id: time_gear_2
+    Name: Time Warp 2
+    Description: Slow foes 7%
+    Level: 2
+    MergeId: time_gear_3
+    FillToActive: 0
+    ActiveObjectPath: time_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.15
+    WeaponId:
+    FragmentId: time_gear_1
+    VirtualPower: 80
+    MergeTip: Slow foes 7%
+    NewTip: Slow foes 7%
+  - Id: time_gear_3
+    Name: Time Warp 3
+    Description: Slow foes 10%
+    Level: 3
+    MergeId: time_gear_4
+    FillToActive: 0
+    ActiveObjectPath: time_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.2
+    WeaponId:
+    FragmentId: time_gear_1
+    VirtualPower: 165
+    MergeTip: Slow foes 10%
+    NewTip: Slow foes 10%
+  - Id: time_gear_4
+    Name: Time Warp 4
+    Description: Slow foes 15%
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: time_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.25
+    WeaponId:
+    FragmentId: time_gear_1
+    VirtualPower: 280
+    MergeTip: Slow foes 15%
+    NewTip: Slow foes 15%
+  - Id: critical_gear_1
+    Name: Critical Edge 1
+    Description: Crit rate +2%
+    Level: 1
+    MergeId: critical_gear_2
+    FillToActive: 0
+    ActiveObjectPath: critical_gear_1
+    GearsType: Support
+    BuyType: Coin
+    Price: 35
+    Sell: 11
+    Power: 0.1
+    WeaponId:
+    FragmentId: critical_gear_1
+    VirtualPower: 35
+    MergeTip: Crit rate +5%
+    NewTip: Crit rate +2%
+  - Id: critical_gear_2
+    Name: Critical Edge 2
+    Description: Crit rate +5%
+    Level: 2
+    MergeId: critical_gear_3
+    FillToActive: 0
+    ActiveObjectPath: critical_gear_2
+    GearsType: Support
+    BuyType: Coin
+    Price: 40
+    Sell: 13
+    Power: 0.2
+    WeaponId:
+    FragmentId: critical_gear_1
+    VirtualPower: 80
+    MergeTip: Crit rate +5%
+    NewTip: Crit rate +5%
+  - Id: critical_gear_3
+    Name: Critical Edge 3
+    Description: Crit rate +8%
+    Level: 3
+    MergeId: critical_gear_4
+    FillToActive: 0
+    ActiveObjectPath: critical_gear_3
+    GearsType: Support
+    BuyType: Coin
+    Price: 55
+    Sell: 18
+    Power: 0.4
+    WeaponId:
+    FragmentId: critical_gear_1
+    VirtualPower: 165
+    MergeTip: Crit rate +8%
+    NewTip: Crit rate +8%
+  - Id: critical_gear_4
+    Name: Critical Edge 4
+    Description: Crit rate +10%
+    Level: 4
+    MergeId:
+    FillToActive: 0
+    ActiveObjectPath: critical_gear_4
+    GearsType: Support
+    BuyType: Coin
+    Price: 70
+    Sell: 23
+    Power: 0.8
+    WeaponId:
+    FragmentId: critical_gear_1
+    VirtualPower: 280
+    MergeTip: Crit rate +10%
+    NewTip: Crit rate +10%

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: weapons
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: weapons
+  m_GUID: d6c082af942d241058143e1851fa391d
+  m_SerializeEntries:
+  - m_GUID: 1c170c92be521b948a57378902983f61
+    m_Address: FireShooterWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 234233c4de8c4424b82d24edab608f6b
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39d8bfe78ebc70843ac706b2c46d52c2
+    m_Address: LightningShooterWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 1bcd2a70e874a764da0519e22d21858b
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 509681e05bbb7ff449ae448f0c06ae0f
+    m_Address: RocketLauncherWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5083a13104b571148aeb06a41aea3745
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b896850cfb807d4c861523da0178b58
+    m_Address: FreezeEffect
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3f280d494a1274d4e9a04e9bd0db516f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 704b7f5118560cf4880680538aa32e51
+    m_Address: LaserStraightWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5a6926f7f4a2a0f458c28b297feb24f3
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8bd85fe4a36330d4ab80c95e8b6ef90d
+    m_Address: BulletShooterWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8ddc0a4780b73ea4196eba1d7abca138
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 943c64650dc468147963638a1c784f81
+    m_Address: LaserAutoTargetWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 6573aa9ab9ef9174e9f615c43c76d366
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbe3fcbd4c1236f428c295453205ccdd
+    m_Address: IceShooterSlowWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 20cb28322204c074b82989bed93befc0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfecaca367151f44bb2b9ed09ea37e69
+    m_Address: IceShooterFreezeWeapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ff4b5e7272eaabf4984660b203117df8
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de4341643ea07c3489d346b1b2195fea
+    m_Address: SimpleLightningBoltAnimatedPrefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 2736bbc2f2c78a949957b0719c2992bd
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: be1f226579c2a4867b3a0edb62870182, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a2566a6e040484796b90134d6793016f, type: 2}
+    - {fileID: 11400000, guid: 0358b1839bdf04167bea7cd9a63879a5, type: 2}

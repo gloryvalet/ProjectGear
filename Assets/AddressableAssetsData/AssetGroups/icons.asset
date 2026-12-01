@@ -1,0 +1,449 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: icons
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: icons
+  m_GUID: 14005efa97c6f4a24b30018de465617d
+  m_SerializeEntries:
+  - m_GUID: 02023f1cc23af25b985a957d1c4245db
+    m_Address: Rocket
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5d476a558fbcaf348abbb748843973ae
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04f3f767cdf039744b796275e1ce5362
+    m_Address: icon_gem_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8347ebfaf7d75f046a806daef1e5f9c0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 079d8b2e89bf99c4ab6c03a9643d97cc
+    m_Address: Icon_Resonance
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fbab559191e533344b7ef5dfda7fa8e9
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 144ffb3b246bf674b99cf8be964e31f0
+    m_Address: Bullet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f6519527ebeda914aa6ee1a42e003970
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1600bd63f62af844b869c154cc3afc51
+    m_Address: Rocket
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5d476a558fbcaf348abbb748843973ae
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1cf75d6cc2bee6bc8036b143195de103
+    m_Address: Ice_Boss_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - a4e2363ef3a088a41bdb2317cc7bef0f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2423c02008393af4fa0803b1b34db253
+    m_Address: Enemy_Green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f5d66d2163cfda044b9491f445e56383
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29e0e098252669fb99bf303cc7299ca6
+    m_Address: Fire_Ball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 01c0e67a49ac7f84891a966d4f97981c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b082aa3a8cbc69f6d60c6841bf6e73d
+    m_Address: Icon_Element_Fire
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 01594a53d252120499ea8a67ee7c4924
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2eaf2077a11e02b4aab1a4585080a5d6
+    m_Address: Icon_Crit
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 4fcf70260fd297d44833f22d50a46450
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33607e412fb89504c95ed54db06b50c2
+    m_Address: Ice
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 969090aa835b0f146bb8d1fdf5be651c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39ed37f15e1e6bd4caed57e56caa7450
+    m_Address: icon_easy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - dae442af0c2f0184395c5a755b51b3b0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c686f6511d94e341b804ba129ad4119
+    m_Address: Icon_Coins
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 28da6d37ceb9dce429407ad081f6248a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d1f6c1ca629171f70c883a61f1475d2
+    m_Address: Icon_Element_lightning
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 914b59f5dccdda846980eed96ec8826f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 443e8cfd23cc0064b905ed0c739c7bb9
+    m_Address: Boss_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 32c0ad3128ac8254da87ecd2fcfd790f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b9864203869b6a92b63ba7eca5e08fd
+    m_Address: Ice_Ball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 1950d2499e2ff6f45a8dee7dd3c7549a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e3c27dc87595fc697820f07e6a56f71
+    m_Address: Enemy_Blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - acf1df414a82f464d9aa19d601ee5a25
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5205aad9b7a428ccbdf1c0385735f169
+    m_Address: Icon_Hourglass
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0c2bacd3a50f8554d8f851943a258d5e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52e76949c3e49c3478e8b5008522fa79
+    m_Address: Fire_Ball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 01c0e67a49ac7f84891a966d4f97981c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5378e83103a45eb4a9f6d1c685eab0d2
+    m_Address: Icon_Element_Ice
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - b92ed43d919112445b3b23d6ac2fecde
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 540719e8430292c165c908677245e9c3
+    m_Address: Lightning_Ball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 05332bc9448539b419ac86f2b58aa958
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56b1b0c6d2b7e036d5193c4d75c9f012
+    m_Address: Ice_Boss_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 36fcf167d411a654b93c43890484b01e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58687d4ae84f331256c3faafaaa2b348
+    m_Address: Laser_Auto
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f13293664a34b3b4897bd2eddf08f3c0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a301e3f979fd74438e53a6d6c05c2b7
+    m_Address: Enemy_Blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - acf1df414a82f464d9aa19d601ee5a25
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b7e2a05ae5ff1a4889261b6d27105fa
+    m_Address: Icon_Element_lightning
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 914b59f5dccdda846980eed96ec8826f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5bf2cd7a5a9698aae221e43ebfaa5640
+    m_Address: Icon_Element_Laser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 38f796fce05e8194baa0be06d95712aa
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 639de93809a78ed47876b30aef9d61ab
+    m_Address: Ice_Ball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 1950d2499e2ff6f45a8dee7dd3c7549a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 695446cf6ad608e48b5501279fbe4d28
+    m_Address: Ice_Spike
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 9e470bdf8a195694597666cc74541e5e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d561e4428ed8224edfdb6e765d4bf66
+    m_Address: Icon_Coins
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 28da6d37ceb9dce429407ad081f6248a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 726f4361875d8ab4fb8e26330bd338a8
+    m_Address: Enemy_LightRed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 97ef94ade7470c840b83822629739ab1
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 727cfc5e3f36a9c458cf9a04ca7a048e
+    m_Address: Icon_Hourglass
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0c2bacd3a50f8554d8f851943a258d5e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e26b0914cb6ca342b8babc556d26365
+    m_Address: Icon_Overclock
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - dffd7eba95484014bb1e40d8166060fd
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7eb1f97a61fa05f0320245c42f1e99c6
+    m_Address: Icon_Shield
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ff8eaba818f56b445af735286474cb43
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8216106628b0f7a4ebd718d427748cdd
+    m_Address: Icon_Health
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 53e55f5c2a852ad45af7d687904a00ad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8355827031d1ce848b3c133464038f1c
+    m_Address: icon_insane
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3be09b793c77a114cb27119a3f89b98e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83d144c2a1dbda14986849357f8d3f99
+    m_Address: demo_enemy_skill_icon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0c61a285ef1661644a738a538cb78da3
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 843e219c9241aabe6671c4b8424b1e97
+    m_Address: Ice
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 969090aa835b0f146bb8d1fdf5be651c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 848397c55c5d43b43bb86d2aa788bf5f
+    m_Address: Enemy_Red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 76ba673a3558e9a4cbbd6ccd43804231
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88008b31a5a339c42a429c1168d26658
+    m_Address: Icon_Element_Laser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 38f796fce05e8194baa0be06d95712aa
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89f61030747a9a87b4240d578718ae79
+    m_Address: Ice_Spike
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 9e470bdf8a195694597666cc74541e5e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c174d5532d37a74b9c755b973f56f15
+    m_Address: Boss_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 47ec20cea52a24348a97fd2b823cc00f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e1fcda5aa086658d88afe3e873dbfc9
+    m_Address: Laser_Straight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 7d784e279b8783042805b9ed41dd0179
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d731442a925238f05a9d39b049167ba
+    m_Address: Icon_Crit
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 4fcf70260fd297d44833f22d50a46450
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a20930e508c5c174f8c0e43454da346f
+    m_Address: Icon_Shield
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ff8eaba818f56b445af735286474cb43
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5b8ede126469614b86044102198aec4
+    m_Address: Ice_Boss_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 36fcf167d411a654b93c43890484b01e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2037016be5f44d448ede84f8e2f91ed
+    m_Address: Icon_Element_Fire
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 01594a53d252120499ea8a67ee7c4924
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b36051b3430d56b4abbe91f2d8fe5740
+    m_Address: icon_hard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ed53e4dbe8d7ff24b88f1ca685bb75b2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5bdbf0521f36ad49b09ce5dd40789ca
+    m_Address: icon_normal
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0aded3eaaf52e4f4cbbec3e3aadc1258
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b67929edb31fc0448b894432ed612412
+    m_Address: Lightning_Ball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 05332bc9448539b419ac86f2b58aa958
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b861477719529bfd25bc1aac756aca96
+    m_Address: Icon_Health
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 53e55f5c2a852ad45af7d687904a00ad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bad5c30e49c0d09b66c058c7030fc4ed
+    m_Address: Icon_Overclock
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - dffd7eba95484014bb1e40d8166060fd
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb03f3ba01623630120cb6b7764cc7b7
+    m_Address: Icon_Resonance
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fbab559191e533344b7ef5dfda7fa8e9
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb50006f33ae5756ddcafc033cba0b78
+    m_Address: icon_insane
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3be09b793c77a114cb27119a3f89b98e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd4beedc6d9b5918b6ef7e8379a60fb8
+    m_Address: Boss_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 47ec20cea52a24348a97fd2b823cc00f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2ac4901b0d877d9cee7a6e377f77336
+    m_Address: icon_easy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - dae442af0c2f0184395c5a755b51b3b0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6217ac904215b5688e2aa21971d1051
+    m_Address: Boss_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 32c0ad3128ac8254da87ecd2fcfd790f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc8d0cc392606f14399feb617b935029
+    m_Address: icon_coin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e44735ea549b5c54ea335c85c5e6fd35
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce7aab2e827d5a4ada26528929bfbfd2
+    m_Address: icon_normal
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0aded3eaaf52e4f4cbbec3e3aadc1258
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfa084875a282147ef40f87f5b2dcbb4
+    m_Address: Icon_Element_Ice
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - b92ed43d919112445b3b23d6ac2fecde
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d56a5aaaf39f3c90be2416c68084495a
+    m_Address: icon_gem_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8347ebfaf7d75f046a806daef1e5f9c0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db4bd19674d886c48bca39cfd6e88010
+    m_Address: demoEnemy_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 1235bb64212143a4ca7b50eb75c94706
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dca9ae84293523e7cd31579e7d3b15ec
+    m_Address: icon_hard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ed53e4dbe8d7ff24b88f1ca685bb75b2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3442464380f08f45ada833a0b6dd6da
+    m_Address: Laser_Auto
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f13293664a34b3b4897bd2eddf08f3c0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e61d193569d751f45bb805d3c9f94fa9
+    m_Address: Enemy_LightBlue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ef6070448e69ec045a26b3ce86a5fb7c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e995863a1c55f4d26a22b5ed91561548
+    m_Address: Bullet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f6519527ebeda914aa6ee1a42e003970
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edeef43ab910e424a837cb5610e0f056
+    m_Address: icon_gem_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0026b79a1fcd6b7499145ba2e3806df5
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f19e75f0d8f65d59a0a437d6b7c5c7cc
+    m_Address: icon_gem_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0026b79a1fcd6b7499145ba2e3806df5
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f3142315817b71ed5bbe126905a3e72f
+    m_Address: icon_coin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e44735ea549b5c54ea335c85c5e6fd35
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f87034f5389e0324d9f400c31e6e4684
+    m_Address: Ice_Boss_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - a4e2363ef3a088a41bdb2317cc7bef0f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8fc483e1afcd374c9a40cfb4415e351
+    m_Address: Laser_Straight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 7d784e279b8783042805b9ed41dd0179
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd5a364d0920a744890a670ac4ff68ba
+    m_Address: Enemy_Yellow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f7e09fb1572fe054982bd05488597ce7
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: be1f226579c2a4867b3a0edb62870182, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a873c7742d4994b3784d6aead7428c24, type: 2}
+    - {fileID: 11400000, guid: ee03423c7cae5485f90cfcd5acf2d661, type: 2}

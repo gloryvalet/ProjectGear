@@ -1,0 +1,455 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: gears
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: gears
+  m_GUID: b74907d61e2cc4e29b8ec24b700c4504
+  m_SerializeEntries:
+  - m_GUID: 029f792296c1ed54fb7a46a99494e7d6
+    m_Address: gear_attack_lightning_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 74ffd0bcc3b1bc14e86afd2bdd4871db
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 042d6073eafba974190cae227e93f7bb
+    m_Address: gear_attack_ice_freeze_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f9051e81ec3e1ba43be8f42201e05219
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0446e1d3e41dcf34484db07ba0425556
+    m_Address: gear_attack_laser_auto_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 0ed2979e781cfdc438b17be4a3bebeba
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 105df3fde0c9f444880879237154310c
+    m_Address: overclock_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3793048fc79f08a4198d1be2f4a6da06
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 119c712e6bee4a04aa197bacba95ee0d
+    m_Address: base_gaers_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 95ad84ec3660515438c7ba9235980869
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b370e7e49cf64d47aba8bb8ce9290e4
+    m_Address: gear_attack_ice_slow_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fdf0b631c4169a34688bbdc4ae159f8a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f016a62bf9473a41978deeee1a0755e
+    m_Address: gear_attack_bullet_shooter_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aaf3be1af8a077e4393cabe2b48cc4d0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23a42838b39d81e40af9441f1777ce11
+    m_Address: base_gaers_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 81feed37dd70f0b4495ed7591372da10
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24842233a4714b647a244fc56c75e444
+    m_Address: core_gears_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aab777e3cae86ae4fb80cc5ec923b8e2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e0b7b5aa82c58c42945b15c3ac45390
+    m_Address: gear_attack_rocket_launcher_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 629f9659673447647a725a468a3b8df0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30ca24a4e6762e545837de46dd9f8bf3
+    m_Address: gear_attack_fire_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - cf6c901e07e37174cb5a509488a9f6f5
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32bd3356069ae4048af4d5ddbd3e6b75
+    m_Address: critical_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - fc2a8dfed43f4d24988eb9cbbcf9c8a3
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3598d9342b4a1b54dbede2bd176ef8db
+    m_Address: overclock_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 813bc166b8326214185618ad34b909f4
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a5b1bd6e7c056144bdf9f99dd9500c2
+    m_Address: barrier_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5bbda74104ba81d4d8697a016d0d2bbb
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c01c7b69f21ef647a1b994945bc35b7
+    m_Address: overclock_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d8b8bc5281b82054f9ce158830aff868
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cf7a465b21555d42bb099afbc8558e2
+    m_Address: power_element_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3e4b68911fefdd04c9e9c62a54ed4b7d
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42699c8155f0de041be9d25ba9cf945f
+    m_Address: core_gears_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d2f20b4cf1cd76842b73e2e5f12990ec
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 485b689da12cb054eaa87eb4e1e7f32c
+    m_Address: critical_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8cab61559b00adf409f83dddbe42f142
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ba316105381bd0419ed0d416f75c08d
+    m_Address: coin_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f656cc963930fd14b9a9d53a4bb5b605
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ea8f535814e9364d90e28716676dba9
+    m_Address: base_gaers_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5d53b1afd0ecf9649a7ba5725093a080
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5018476150bbe694db58e382e048afce
+    m_Address: barrier_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f5083748aa0c2904f9e0323401aab854
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51cb65f9d6ccbe2448d9ebae819b28b6
+    m_Address: coin_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ac28ed1f0bc90924296f0d93ca65674c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54245cdb447ba2c40bb873d0ba26ddc5
+    m_Address: gear_attack_ice_freeze_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 39f1341f7be6dc34d9eafe8e85272246
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56a81771931cb4a44bfbe28ab05985a4
+    m_Address: hexa_resonance_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8fda33712bb92ce4297960e103fdc1b3
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56bfcc19a1ed33142a319e2b3b3b5339
+    m_Address: healing_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 7b99df1738721dd4d863a1489e204178
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59cfcb21732b39f4d89e8404940cf510
+    m_Address: power_element_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - a4b0bf68848f8764dae3be310750fcab
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a5e2a1915ec93b4485b4bdeb8149554
+    m_Address: gear_attack_ice_slow_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 752bf752b79699b468593f54b51536a5
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b335e9a62826594fb25aebcbcdfc6d0
+    m_Address: healing_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 1adf627e9e2ab7c45b0ea919c1c1d75f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6520552541243f9448938738b3699c59
+    m_Address: overclock_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d43203215f3a1604199d7646b979e319
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68f9db621dd5e674f8d39f4b60fa7008
+    m_Address: gear_attack_ice_freeze_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 2b28a22ecdf37c44d9fba8e2da14c111
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a7e1c5e81cff4b489157a875a3f1c41
+    m_Address: gear_attack_rocket_launcher_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - eb5afb29505412d49bd6f397b61c469d
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d3bb1d0f1c162840b19aafeb6df7faf
+    m_Address: gear_attack_rocket_launcher_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 838e933cc2cfa5b4591f4b74a9c5d3fc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fa19494f62e8d64580824fb4952c50e
+    m_Address: barrier_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d18c08229e61f714698080259d520f97
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fbcccd5f7fb3b8419aed0d15e3803c2
+    m_Address: gear_attack_ice_slow_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 530b110ac39f6b3478a0943200ab06ac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72afebb4769890d43a5efe0384539b87
+    m_Address: gear_attack_laser_straight_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 603f02623d133374184fe2c602cfa8ff
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 758ca820453ed094fb2e11a1e0506b67
+    m_Address: gear_attack_lightning_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 35c7564265f8e7741bd211aac54af9d0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7de056c2f72f18e4a82b9cb7228c7985
+    m_Address: gear_attack_fire_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 49cf6d928178b6849891392a527b3d55
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 812f481b965d5fa4ea1b51f6981d2e7e
+    m_Address: healing_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - c70863fa4ceb4284183e7b71f731c425
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 847df24c88c898a41b21773a894e1261
+    m_Address: gear_attack_fire_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - a27ea92e374493844b0c42298f540b2d
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8eda8d39f35bc294f83c030d746da391
+    m_Address: core_gears_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - cb4eef4f80f49834c91238943ab0c1bc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f40b32c89ead2240891ad020d5376ad
+    m_Address: power_element_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 4ef0894b73ef3094bb125b17ad1d88d4
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8fb55af784a06f34181b830d3c5eaff9
+    m_Address: coin_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8fa4950a87ffed2489337cff0261eea8
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90b2917a8fdd4c44eb86218fefd8c4ff
+    m_Address: gear_attack_bullet_shooter_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8d76147c61889f840acfcc927d2c8e3f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9644d32c44b49e94495d306bdfa81c42
+    m_Address: gear_attack_laser_auto_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - dea50d7684bde024f9e651fcd5890dee
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9eee4794e23f62044b3ccf5aa95b6cd1
+    m_Address: core_gears_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 60444a77420ea8943a31b9e5e11e2296
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1a4ece0cdb733d4788da75bc5ffb680
+    m_Address: gear_attack_fire_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - c965ca4e72b783b48ac4f7549d996b4e
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3fe64d4769ddc1479994ebc060744a5
+    m_Address: time_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8e53891d06bb80647ba7491a7f458c85
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a65ef3c5c54bec84aab5532bacbe69ea
+    m_Address: gear_attack_laser_auto_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 94b44638beffb3845a768e06114bf13a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6de8a87d8d2d06469d04cf19129639d
+    m_Address: time_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 36acf34f665f4624cab61b40b299ca7a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a89817596f8820948b65b9e92247272d
+    m_Address: gear_attack_bullet_shooter_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e639df08a4dbf9746a76bc53ca895ecb
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af598fb33a6acaa4cad7d54cfc398aa6
+    m_Address: gear_attack_rocket_launcher_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - b7e295ed20176c448af6f386a4785ee3
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b052a5dabc3d21247ae5a5158604fd68
+    m_Address: coin_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 22e25559395b92c43aba8d206c9f7372
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b11788a8b49d1e14cbb1e541a7524efa
+    m_Address: gear_attack_laser_straight_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e47fb4e78861063488b8755a17fc7401
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4b5d9b3fe3236047b05a69b6ec5dbaf
+    m_Address: gear_attack_lightning_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - daa899227c9640d4da613b16d9804423
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b964a48c22238dd498bf3761617be0fd
+    m_Address: barrier_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - cf9c3d611be62f14a84e2518122050d2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb86e5061b4479e47b863d268678336d
+    m_Address: gear_attack_laser_straight_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5c5a9bfa82a0b704e97cf78e25d67439
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbc3163f4756ddd49bae3f899a7b4343
+    m_Address: gear_attack_laser_straight_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 9d742e772d4898d409aee4001b3aca92
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc4cb710088fc7f4e87fe3f471392d4b
+    m_Address: hexa_resonance_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3acccf0ebf815444197b33e4ec5f1f13
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1890f29008770244bbf983b7f9fed4a
+    m_Address: hexa_resonance_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 81e1cadb2919db642be7f4d8e6cbf88c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c51a5a9c21c6a684c84520affab37ce0
+    m_Address: gear_attack_ice_freeze_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 129dbf4353628c64ca1d9d3dca29bf32
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c74baf4bd6b862344b2a89dc321d436e
+    m_Address: gear_attack_ice_slow_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - af14fb23bccba234ebe2ca3f0b5e4be5
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbb51086c6de1bb429c7fe22fabaab57
+    m_Address: critical_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - bc85fe38b788cfb4cac65b982cebe839
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc5cd5312f124c941bd785a7e2c1c02d
+    m_Address: power_element_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5878e72e597db544c9cdb463df646231
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfb2a93d9e0136f4e96d42274dfd640c
+    m_Address: gear_attack_bullet_shooter_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 035fe65d657ebe843877d33f13657258
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0f766a4fc57f3f4a81c7f3d254160bb
+    m_Address: critical_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5eb3330f7ea03af4c837dda2183a909f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d27e300ff3d81b34abaf7367bd706671
+    m_Address: time_gear_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - b7cc3f114436fd044b2a3f041c7c467c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e093b0c5276d79544869e740f7fde243
+    m_Address: healing_gear_3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - b2ed32a62d7a7cb4886dfeb1d1b6b094
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e83a9c5aa6db30f4faae8113a83d0384
+    m_Address: hexa_resonance_gear_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3b5bbe71b38e27d40b4aac9f7ef73157
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec69a7c3bcb867f47a275ab8fdf985aa
+    m_Address: time_gear_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 2d98a47c74f0c414f82a02afe931c0db
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f021f5d0e40b537498f70bafbb0bc5ec
+    m_Address: gear_attack_lightning_4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 94c7592c9f9a1d94885e6f196e213059
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc0bc553e6641ed42a14d2066b38f28e
+    m_Address: base_gaers_2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 812276c7b83aed846b6a47faa119abe8
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd1b5f5e715e5074ba6993dbf0321b8c
+    m_Address: gear_attack_laser_auto_1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 9044e80c707e1a9449e3c96714412748
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: be1f226579c2a4867b3a0edb62870182, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 9a7562d2d7cf04753bd757af72511e7c, type: 2}
+    - {fileID: 11400000, guid: bde5f539b068743fb9aa643839694611, type: 2}

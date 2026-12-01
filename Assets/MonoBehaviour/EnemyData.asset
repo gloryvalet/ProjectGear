@@ -1,0 +1,468 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37d4342d8d1763b6fbeebc67d0c611e9, type: 3}
+  m_Name: EnemyData
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  data:
+  - Id: enemy_tut_1
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 1
+    MaxHp: 1
+    Coin: 7
+    Experience: 10
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_tut_2
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 2
+    MaxHp: 1
+    Coin: 4
+    Experience: 5
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 5
+    Coin: 2
+    Experience: 10
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1_1
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 20
+    Coin: 2
+    Experience: 10
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1_1_2
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 50
+    Coin: 2
+    Experience: 10
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1_2
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 100
+    Coin: 3
+    Experience: 7
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1_3
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 200
+    Coin: 3
+    Experience: 5
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1_4
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 500
+    Coin: 4
+    Experience: 5
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_1_5
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 1000
+    Coin: 4
+    Experience: 5
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: enemy_2
+    Name: Normal Enemy 2
+    IconPath: demoEnemy_1
+    PrefabPath: EliteEnemy
+    Size: 2
+    Stack: 5
+    MaxHp: 500
+    Coin: 5
+    Experience: 50
+    KillRewards: []
+    SkillId:
+    BodyRange: 2
+  - Id: enemy_3
+    Name: Normal Enemy 3
+    IconPath: demoEnemy_1
+    PrefabPath: BossEnemy
+    Size: 3
+    Stack: 5
+    MaxHp: 2000
+    Coin: 20
+    Experience: 100
+    KillRewards: []
+    SkillId:
+    BodyRange: 4
+  - Id: enemy_4
+    Name: Normal Enemy 4
+    IconPath: demoEnemy_1
+    PrefabPath: EliteEnemy
+    Size: 1
+    Stack: 8
+    MaxHp: 5000
+    Coin: 50
+    Experience: 50
+    KillRewards: []
+    SkillId:
+    BodyRange: 2
+  - Id: enemy_5
+    Name: Normal Enemy 5
+    IconPath: demoEnemy_1
+    PrefabPath: BossEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 10000
+    Coin: 100
+    Experience: 100
+    KillRewards: []
+    SkillId:
+    BodyRange: 4
+  - Id: speed_normal
+    Name: speed_normal
+    IconPath: demoEnemy_2
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 100
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: SpeedSkill
+    BodyRange: 1
+  - Id: shield_normal
+    Name: shield_normal
+    IconPath: demoEnemy_3
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 300
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: SheildSkill
+    BodyRange: 1
+  - Id: shield_elite
+    Name: shield_normal
+    IconPath: demoEnemy_3
+    PrefabPath: EliteEnemy
+    Size: 2
+    Stack: 5
+    MaxHp: 300
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: SheildSkill
+    BodyRange: 1
+  - Id: bomb_normal
+    Name: bomb_normal
+    IconPath: demoEnemy_4
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 500
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: BombSkill
+    BodyRange: 1
+  - Id: laserhorizontal_normal
+    Name: laserhorizontal_normal
+    IconPath: demoEnemy_5
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 500
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: LaserHorizontalSkill
+    BodyRange: 1
+  - Id: laservertical_normal
+    Name: laservertical_normal
+    IconPath: demoEnemy_6
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 500
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: LaserVerticalSkill
+    BodyRange: 1
+  - Id: laserboth_normal
+    Name: laserboth_normal
+    IconPath: demoEnemy_7
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 500
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: LaserBothSkill
+    BodyRange: 1
+  - Id: splitter_normal
+    Name: splitter_normal
+    IconPath: demoEnemy_8
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 700
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: SplitterSkill
+    BodyRange: 1
+  - Id: mutant_normal
+    Name: mutant_normal
+    IconPath: demoEnemy_9
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 300
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: MutantSkill
+    BodyRange: 1
+  - Id: mutant_normal_1
+    Name: mutant_normal
+    IconPath: demoEnemy_9
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 700
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: MutantSkill
+    BodyRange: 1
+  - Id: leech_normal
+    Name: leech_normal
+    IconPath: demoEnemy_10
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 0
+    MaxHp: 2000
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: LeechSkill
+    BodyRange: 1
+  - Id: leech_boss
+    Name: leech_normal
+    IconPath: demoEnemy_10
+    PrefabPath: BossEnemy
+    Size: 3
+    Stack: 0
+    MaxHp: 1000
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: LeechSkill
+    BodyRange: 1
+  - Id: fortress_elite
+    Name: Normal Enemy 3
+    IconPath: demoEnemy_1
+    PrefabPath: EliteEnemy
+    Size: 2
+    Stack: 0
+    MaxHp: 1200
+    Coin: 30
+    Experience: 100
+    KillRewards: []
+    SkillId: FortressSkill
+    BodyRange: 2
+  - Id: fortress_normal
+    Name: Normal Enemy 3
+    IconPath: demoEnemy_1
+    PrefabPath: BossEnemy
+    Size: 3
+    Stack: 0
+    MaxHp: 500
+    Coin: 30
+    Experience: 150
+    KillRewards: []
+    SkillId: FortressSkill
+    BodyRange: 2
+  - Id: regenerator_normal
+    Name: regenerator_normal
+    IconPath: demoEnemy_12
+    PrefabPath: EliteEnemy
+    Size: 2
+    Stack: 5
+    MaxHp: 1700
+    Coin: 20
+    Experience: 50
+    KillRewards: []
+    SkillId: RegeneratorSkill
+    BodyRange: 1
+  - Id: regenerator_boss
+    Name: regenerator_normal
+    IconPath: demoEnemy_12
+    PrefabPath: BossEnemy
+    Size: 3
+    Stack: 5
+    MaxHp: 5000
+    Coin: 20
+    Experience: 50
+    KillRewards: []
+    SkillId: RegeneratorSkill
+    BodyRange: 1
+  - Id: alchemist_normal
+    Name: alchemist_normal
+    IconPath: demoEnemy_13
+    PrefabPath: EliteEnemy
+    Size: 2
+    Stack: 5
+    MaxHp: 350
+    Coin: 20
+    Experience: 50
+    KillRewards: []
+    SkillId: AlchemistSkill
+    BodyRange: 1
+  - Id: alchemist_boss
+    Name: alchemist_normal
+    IconPath: demoEnemy_13
+    PrefabPath: BossEnemy
+    Size: 3
+    Stack: 5
+    MaxHp: 5000
+    Coin: 20
+    Experience: 50
+    KillRewards: []
+    SkillId: AlchemistSkill
+    BodyRange: 1
+  - Id: ChildSplitter2
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 200
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: ChildSplitter1
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 50
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId: SplitterChildSkill
+    BodyRange: 1
+  - Id: FortressChild
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 150
+    Coin: 4
+    Experience: 7
+    KillRewards: []
+    SkillId:
+    BodyRange: 1
+  - Id: diamond_normal
+    Name: Normal Enemy 1
+    IconPath: demoEnemy_1
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 100
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: CurrencySkill
+    BodyRange: 1
+  - Id: ticket_normal
+    Name: Normal Enemy 2
+    IconPath: demoEnemy_2
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 100
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: TicketSkill
+    BodyRange: 1
+  - Id: chest_normal
+    Name: Normal Enemy 3
+    IconPath: demoEnemy_3
+    PrefabPath: NormalEnemy
+    Size: 1
+    Stack: 5
+    MaxHp: 100
+    Coin: 2
+    Experience: 7
+    KillRewards: []
+    SkillId: ChestSkill
+    BodyRange: 1

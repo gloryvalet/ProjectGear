@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: enemy
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: enemy
+  m_GUID: 96efaa4c8070b49438732eacabd114f8
+  m_SerializeEntries:
+  - m_GUID: 0463b45e80571524db9e5b7e1b8e4f48
+    m_Address: TicketSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - f08c816a5f8b74f4b88153f00c82a292
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 051b0d64f7d0f1340bc4baa11f4ce2e4
+    m_Address: SpeedSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 44d01a1800c48564daf256a732912d2b
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ec62c2fafbc12b4191ba0f54da2446d
+    m_Address: LaserVerticalSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 999be163d1f728248a6adf8ca5f72b7a
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12d7f4cb3d22f8649af002bdb308c244
+    m_Address: EliteEnemy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 2a1e02829642d3649b58a2962ca25438
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42f91bb5f71af6541818ef978a1cb565
+    m_Address: ChestSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 4691d956c5a722741b77307446efb216
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f886f0da661daa41be0584dc7a53d7d
+    m_Address: LaserHorizontalSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 14b0ea63f6cd50744a962b92be65319f
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65437108baaec9e4aa04ff446ce115b1
+    m_Address: SplitterChildSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 73853cd1a22b55b44bfa995bfd6d93ea
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7042c66f46a273447881a1ff4ce7214f
+    m_Address: SplitterSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 907ef7c301d28e549bd427021f99823d
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78b669276864b344787ef0a6e8fbd8b4
+    m_Address: SheildSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - c49a32a62796f0b44be90ca9db08b6f0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cc5851fb190ec44995cd07227a160e7
+    m_Address: LeechSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e5c113f4558237745898f757d1609ffd
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6cf6a2accb34234bb70b05ace8a9500
+    m_Address: RegeneratorSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 011e1595532957d488df0da58177febe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7fac8aaeca948b4ba980e136352ea97
+    m_Address: BombSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 409551a6f62c8af4e8761f3ac7087e19
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b264141b136dcc146981dc48934f4c76
+    m_Address: AlchemistSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 524aaf56c8598c0488d410cedd03f60d
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: caab102b3a0ed5a49a657d5665be6787
+    m_Address: MutantSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 50737254728855e45927f36bfabc5ed2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3b3f71fc722bdd479c296894591c9e8
+    m_Address: CurrencySkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d44995cf8e832ff43a7311efc8254b9b
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da0bf3f7acc62144ab6ad10d28876d22
+    m_Address: NormalEnemy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 2d4c0f0390a4c3043b1373ed7b9fc3d2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7987b9aa7c48ea418f777ac03d8a62c
+    m_Address: BossEnemy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 3c68a9d7405ef39408ba34f9fa9bcfd8
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5eff252e55949c40a962fdd83394e60
+    m_Address: LaserBothSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5a7e38a18c4e5d4469ce21be5fddbde0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd8773afc8266284f85bb1939a0e9d7d
+    m_Address: FortressSkill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 382c64f6ec854554180f942d7b28aeb5
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: be1f226579c2a4867b3a0edb62870182, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: f4a09d533e98242e7b761997490e3168, type: 2}
+    - {fileID: 11400000, guid: 1d21abd0b299e46859bda39a848199fd, type: 2}

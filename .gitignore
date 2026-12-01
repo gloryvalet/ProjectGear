@@ -1,0 +1,30 @@
+# Unity Editor-generated local state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/*.csproj
+/*.sln
+.DS_Store
+
+# Local validation output
+/.utmp/
+/Builds/
+
+# Third-party Unity assets obtained separately for local development
+/Assets/Plugins/DOTween.dll*
+/Assets/Plugins/DOTweenPro.dll*
+/Assets/Plugins/Assembly-CSharp-firstpass/DG/
+/Assets/Plugins/Assembly-CSharp-firstpass/DG.meta
+/Assets/Plugins/Sirenix.*.dll*
+/Assets/Plugins/AllIn1SpriteShaderAssembly.dll*
+/Assets/Resources/allin1spriteshader*.shader*
+/Assets/Shader/AllIn1Sprite*.shader*
+/Assets/Shader/AllIn1Sprite*.cginc*
+/Assets/Plugins/spine-*.dll*
+/Assets/Shader/Spine_*.shader*
+/Assets/Shader/Spine-*.cginc*
+/Assets/Scripts/Game/Hovl_*.cs*
+/Assets/Shader/Hovl_*.shader*
+/Assets/Shader/ParticleCenterGlow.cginc*

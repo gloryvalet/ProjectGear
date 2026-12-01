@@ -1,0 +1,343 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fd4ac8cfd9316811ea1801151504c72, type: 3}
+  m_Name: LevelData
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  data:
+  - Id: level_1
+    Order: 1
+    DifficultyType: Normal
+    Phases:
+    - w_tut_0
+    - w_tut_1
+    - phase_1
+    - phase_2
+    - phase_3
+    - Demo_Speed
+    - phase_29
+    MaxLevel: 35
+    UpgradeIds:
+    - Tut_1
+    - Tut_2
+    - level_up_2
+    - level_up_3
+    - level_up_4
+    - level_up_5
+    - level_up_6
+    - level_up_7_1
+    - level_up_8
+    - level_up_9
+    - level_up_10
+    - level_up_11
+    - level_up_12
+    - level_up_13
+    - level_up_14
+    - level_up_15
+    - level_up_16
+    - level_up_17
+    - level_up_18
+    - level_up_19
+    - level_up_20
+    - level_up_21
+    - level_up_22
+    - level_up_23
+    - level_up_24
+    - level_up_25
+    - level_up_26
+    - level_up_27
+    - level_up_28
+    - level_up_29
+    - level_up_30
+    - level_up_31
+    - level_up_32
+    - level_up_33
+    - level_up_34
+    - level_up_35
+    - 
+    FirstUpgrade: Tut_0
+    StartCoin: 17
+    WinRewardId:
+    - 120_gem_1
+    - 60_gem_2
+    - fragment_ice_freeze
+    LoseRewardId:
+    - 10_gem_1
+    - 10_gem_2
+  - Id: level_2
+    Order: 2
+    DifficultyType: Normal
+    Phases:
+    - phase_3
+    - phase_7
+    - phase_4
+    - phase_6
+    - phase_5
+    - phase_8
+    - speed_1
+    - phase_10
+    - phase_12
+    - phase_11
+    MaxLevel: 35
+    UpgradeIds:
+    - level_up_1
+    - level_up_2
+    - level_up_3
+    - level_up_4
+    - level_up_5
+    - level_up_6
+    - level_up_7
+    - level_up_8
+    - level_up_9
+    - level_up_10
+    - level_up_11
+    - level_up_12
+    - level_up_13
+    - level_up_14
+    - level_up_15
+    - level_up_16
+    - level_up_17
+    - level_up_18
+    - level_up_19
+    - level_up_20
+    - level_up_21
+    - level_up_22
+    - level_up_23
+    - level_up_24
+    - level_up_25
+    - level_up_26
+    - level_up_27
+    - level_up_28
+    - level_up_29
+    - level_up_30
+    - level_up_31
+    - level_up_32
+    - level_up_33
+    - level_up_34
+    - level_up_35
+    - 
+    FirstUpgrade: all_weapon
+    StartCoin: 80
+    WinRewardId:
+    - 120_gem_1
+    - 60_gem_2
+    - fragment_bullet
+    LoseRewardId:
+    - 10_gem_1
+    - 10_gem_2
+  - Id: level_3
+    Order: 3
+    DifficultyType: Very Hard
+    Phases:
+    - phase_1_1
+    - phase_10
+    - phase_5
+    - phase_12
+    - phase_13
+    - phase_14
+    - phase_15
+    - phase_16
+    - phase_17
+    - phase_18
+    - phase_27
+    - phase_28
+    - phase_29
+    - phase_30
+    - phase_31
+    MaxLevel: 35
+    UpgradeIds:
+    - level_up_1
+    - level_up_2
+    - level_up_3
+    - level_up_4
+    - level_up_5
+    - level_up_6
+    - level_up_7
+    - level_up_8
+    - level_up_9
+    - level_up_10
+    - level_up_11
+    - level_up_12
+    - level_up_13
+    - level_up_14
+    - level_up_15
+    - level_up_16
+    - level_up_17
+    - level_up_18
+    - level_up_19
+    - level_up_20
+    - level_up_21
+    - level_up_22
+    - level_up_23
+    - level_up_24
+    - level_up_25
+    - level_up_26
+    - level_up_27
+    - level_up_28
+    - level_up_29
+    - level_up_30
+    - level_up_31
+    - level_up_32
+    - level_up_33
+    - level_up_34
+    - level_up_35
+    - 
+    FirstUpgrade: all_weapon
+    StartCoin: 160
+    WinRewardId:
+    - 120_gem_1
+    - 60_gem_2
+    - fragment_lightining
+    LoseRewardId:
+    - 10_gem_1
+    - 10_gem_2
+  - Id: level_4
+    Order: 4
+    DifficultyType: Normal
+    Phases:
+    - phase_3
+    - phase_4
+    - phase_5
+    - phase_6
+    - phase_7
+    - phase_8
+    - phase_9
+    - phase_10
+    - phase_13
+    - phase_14
+    - phase_15
+    - phase_16
+    - phase_17
+    - phase_18
+    - phase_19
+    MaxLevel: 35
+    UpgradeIds:
+    - level_up_1
+    - level_up_2
+    - level_up_3
+    - level_up_4
+    - level_up_5
+    - level_up_6
+    - level_up_7
+    - level_up_8
+    - level_up_9
+    - level_up_10
+    - level_up_11
+    - level_up_12
+    - level_up_13
+    - level_up_14
+    - level_up_15
+    - level_up_16
+    - level_up_17
+    - level_up_18
+    - level_up_19
+    - level_up_20
+    - level_up_21
+    - level_up_22
+    - level_up_23
+    - level_up_24
+    - level_up_25
+    - level_up_26
+    - level_up_27
+    - level_up_28
+    - level_up_29
+    - level_up_30
+    - level_up_31
+    - level_up_32
+    - level_up_33
+    - level_up_34
+    - level_up_35
+    - 
+    FirstUpgrade: all_weapon
+    StartCoin: 160
+    WinRewardId:
+    - 120_gem_1
+    - 60_gem_2
+    - fragment_power_element
+    - fragment_hexa
+    LoseRewardId:
+    - 10_gem_1
+    - 10_gem_2
+  - Id: level_5
+    Order: 5
+    DifficultyType: Normal
+    Phases:
+    - phase_20
+    - phase_21
+    - phase_22
+    - phase_23
+    - phase_24
+    - phase_25
+    - phase_26
+    - phase_27
+    - phase_28
+    - phase_15
+    - phase_16
+    - phase_17
+    - phase_18
+    - phase_19
+    - phase_27
+    MaxLevel: 35
+    UpgradeIds:
+    - level_up_1
+    - level_up_2
+    - level_up_3
+    - level_up_4
+    - level_up_5
+    - level_up_6
+    - level_up_7
+    - level_up_8
+    - level_up_9
+    - level_up_10
+    - level_up_11
+    - level_up_12
+    - level_up_13
+    - level_up_14
+    - level_up_15
+    - level_up_16
+    - level_up_17
+    - level_up_18
+    - level_up_19
+    - level_up_20
+    - level_up_21
+    - level_up_22
+    - level_up_23
+    - level_up_24
+    - level_up_25
+    - level_up_26
+    - level_up_27
+    - level_up_28
+    - level_up_29
+    - level_up_30
+    - level_up_31
+    - level_up_32
+    - level_up_33
+    - level_up_34
+    - level_up_35
+    - 
+    FirstUpgrade: all_weapon
+    StartCoin: 160
+    WinRewardId:
+    - 120_gem_1
+    - 60_gem_2
+    - fragment_fire
+    LoseRewardId:
+    - 10_gem_1
+    - 10_gem_2

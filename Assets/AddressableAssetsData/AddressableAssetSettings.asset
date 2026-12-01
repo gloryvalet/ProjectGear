@@ -1,0 +1,281 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetSettings
+  m_DefaultGroup: c15455e34fff549a09e0b197d58a6901
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 5a772a0d6229bc6478118ec93c59eeeb
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_InternalIdNamingMode: 0
+  m_InternalBundleIdMode: 1
+  m_AssetLoadMode: 0
+  m_BundledAssetProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider
+  m_AssetBundleProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_EnableJsonCatalog: 0
+  m_NonRecursiveBuilding: 1
+  m_AllowNestedBundleFolders: 0
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_UseUWRForLocalBundles: 0
+  m_BundleTimeout: 0
+  m_BundleRetryCount: 0
+  m_BundleRedirectLimit: -1
+  m_SharedBundleSettings: 0
+  m_SharedBundleSettingsCustomGroupIndex: 0
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_BuiltInBundleNaming: 0
+  mBuiltInBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 
+  m_RemoteCatalogLoadPath:
+    m_Id: 
+  m_ContentStateBuildPathProfileVariableName: 
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 1
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: 1a19f8651ff1a4fc6a1515513663727e, type: 2}
+  - {fileID: 11400000, guid: 81aaee188242844418f006247c4e789a, type: 2}
+  - {fileID: 11400000, guid: 0821a1c2fe76040d29ba0993f0566a96, type: 2}
+  - {fileID: 11400000, guid: 0122034b25e1d4ba4abd3e74cd4e6060, type: 2}
+  - {fileID: 11400000, guid: 763b7e73a9bb7437fa6af4fa1d4ba73e, type: 2}
+  - {fileID: 11400000, guid: cce0745e366024bacab4c23e57be15f3, type: 2}
+  - {fileID: 11400000, guid: 4bd8f33cdc98b402b8089c4baf0bc4e5, type: 2}
+  m_BuildSettings:
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: dd140fda28136458aac12b5388011c49
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 0b1bf4e1acb674b9885b5e83f86e4f42
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 1271d748345e0442cad2064a7b4cdf5d
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 556cec5d4d11841df83a870d8012e4f5
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: 8f1926992fc544dcc962d802d6ebfe42
+        m_Value: <undefined>
+      - m_Id: a645207ae4af14ee893c9d5fc36a616f
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+    m_ProfileEntryNames:
+    - m_Id: 0b1bf4e1acb674b9885b5e83f86e4f42
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: 1271d748345e0442cad2064a7b4cdf5d
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 556cec5d4d11841df83a870d8012e4f5
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 8f1926992fc544dcc962d802d6ebfe42
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: a645207ae4af14ee893c9d5fc36a616f
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - 9df5369be04a62e4d8e753cdcb506d75
+    - 30b8e76efa8c02f4cb4859ae676d6edd
+    - 6d54d826498c2c04bb600d2a37d8a813
+    - 8636d6f5e290be24b9523e9e999b59fd
+    - dd176ea203c100a4eb7d306d97113bfa
+    - 01329571ad48f5848ab2d39df6a37387
+    - e3d6636e1fecd7642a2fef6ec5fe5be0
+    - ccf1b98d8df8d604392b9515a1eb2874
+    - e5ce922b886b7ce479e19c1de84936c0
+    - 67e730e17ddfd3144b76645041b80a55
+    - d5c5f67575a13fa448efced8d4471cbf
+    - d0b541d7e679ea54f95f560a164161d8
+    - 976d96921c2c03f4ca607081455b7f37
+    - 5137a7dcfeb561543bcd24abe77499d2
+    - 97ec11f1470fe684382ae5b9d95eaef9
+    - 6374b3b3f835cd24d8fde959d4c29668
+    - 776e187687708bf44943d6707ee182ed
+    - 524aaf56c8598c0488d410cedd03f60d
+    - 409551a6f62c8af4e8761f3ac7087e19
+    - 3c68a9d7405ef39408ba34f9fa9bcfd8
+    - 4691d956c5a722741b77307446efb216
+    - d44995cf8e832ff43a7311efc8254b9b
+    - 2a1e02829642d3649b58a2962ca25438
+    - 382c64f6ec854554180f942d7b28aeb5
+    - 5a7e38a18c4e5d4469ce21be5fddbde0
+    - 14b0ea63f6cd50744a962b92be65319f
+    - 999be163d1f728248a6adf8ca5f72b7a
+    - e5c113f4558237745898f757d1609ffd
+    - 50737254728855e45927f36bfabc5ed2
+    - 2d4c0f0390a4c3043b1373ed7b9fc3d2
+    - 011e1595532957d488df0da58177febe
+    - c49a32a62796f0b44be90ca9db08b6f0
+    - 44d01a1800c48564daf256a732912d2b
+    - 73853cd1a22b55b44bfa995bfd6d93ea
+    - 907ef7c301d28e549bd427021f99823d
+    - f08c816a5f8b74f4b88153f00c82a292
+    - 32c0ad3128ac8254da87ecd2fcfd790f
+    - 47ec20cea52a24348a97fd2b823cc00f
+    - f6519527ebeda914aa6ee1a42e003970
+    - acf1df414a82f464d9aa19d601ee5a25
+    - f5d66d2163cfda044b9491f445e56383
+    - ef6070448e69ec045a26b3ce86a5fb7c
+    - 97ef94ade7470c840b83822629739ab1
+    - 76ba673a3558e9a4cbbd6ccd43804231
+    - f7e09fb1572fe054982bd05488597ce7
+    - 01c0e67a49ac7f84891a966d4f97981c
+    - 969090aa835b0f146bb8d1fdf5be651c
+    - 1950d2499e2ff6f45a8dee7dd3c7549a
+    - a4e2363ef3a088a41bdb2317cc7bef0f
+    - 36fcf167d411a654b93c43890484b01e
+    - 9e470bdf8a195694597666cc74541e5e
+    - 28da6d37ceb9dce429407ad081f6248a
+    - 4fcf70260fd297d44833f22d50a46450
+    - 01594a53d252120499ea8a67ee7c4924
+    - b92ed43d919112445b3b23d6ac2fecde
+    - 38f796fce05e8194baa0be06d95712aa
+    - 914b59f5dccdda846980eed96ec8826f
+    - 53e55f5c2a852ad45af7d687904a00ad
+    - 0c2bacd3a50f8554d8f851943a258d5e
+    - dffd7eba95484014bb1e40d8166060fd
+    - fbab559191e533344b7ef5dfda7fa8e9
+    - ff8eaba818f56b445af735286474cb43
+    - f13293664a34b3b4897bd2eddf08f3c0
+    - 7d784e279b8783042805b9ed41dd0179
+    - 05332bc9448539b419ac86f2b58aa958
+    - 5d476a558fbcaf348abbb748843973ae
+    - 1235bb64212143a4ca7b50eb75c94706
+    - 0c61a285ef1661644a738a538cb78da3
+    - e44735ea549b5c54ea335c85c5e6fd35
+    - dae442af0c2f0184395c5a755b51b3b0
+    - 0026b79a1fcd6b7499145ba2e3806df5
+    - 8347ebfaf7d75f046a806daef1e5f9c0
+    - ed53e4dbe8d7ff24b88f1ca685bb75b2
+    - 3be09b793c77a114cb27119a3f89b98e
+    - 0aded3eaaf52e4f4cbbec3e3aadc1258
+    - 8ddc0a4780b73ea4196eba1d7abca138
+    - 234233c4de8c4424b82d24edab608f6b
+    - 3f280d494a1274d4e9a04e9bd0db516f
+    - ff4b5e7272eaabf4984660b203117df8
+    - 20cb28322204c074b82989bed93befc0
+    - 6573aa9ab9ef9174e9f615c43c76d366
+    - 5a6926f7f4a2a0f458c28b297feb24f3
+    - 1bcd2a70e874a764da0519e22d21858b
+    - 5083a13104b571148aeb06a41aea3745
+    - 2736bbc2f2c78a949957b0719c2992bd
+    - f5083748aa0c2904f9e0323401aab854
+    - cf9c3d611be62f14a84e2518122050d2
+    - 5bbda74104ba81d4d8697a016d0d2bbb
+    - d18c08229e61f714698080259d520f97
+    - 95ad84ec3660515438c7ba9235980869
+    - 812276c7b83aed846b6a47faa119abe8
+    - 81feed37dd70f0b4495ed7591372da10
+    - 5d53b1afd0ecf9649a7ba5725093a080
+    - ac28ed1f0bc90924296f0d93ca65674c
+    - 8fa4950a87ffed2489337cff0261eea8
+    - f656cc963930fd14b9a9d53a4bb5b605
+    - 22e25559395b92c43aba8d206c9f7372
+    - 60444a77420ea8943a31b9e5e11e2296
+    - d2f20b4cf1cd76842b73e2e5f12990ec
+    - aab777e3cae86ae4fb80cc5ec923b8e2
+    - cb4eef4f80f49834c91238943ab0c1bc
+    - 5eb3330f7ea03af4c837dda2183a909f
+    - 8cab61559b00adf409f83dddbe42f142
+    - fc2a8dfed43f4d24988eb9cbbcf9c8a3
+    - bc85fe38b788cfb4cac65b982cebe839
+    - 8d76147c61889f840acfcc927d2c8e3f
+    - aaf3be1af8a077e4393cabe2b48cc4d0
+    - e639df08a4dbf9746a76bc53ca895ecb
+    - 035fe65d657ebe843877d33f13657258
+    - 49cf6d928178b6849891392a527b3d55
+    - cf6c901e07e37174cb5a509488a9f6f5
+    - c965ca4e72b783b48ac4f7549d996b4e
+    - a27ea92e374493844b0c42298f540b2d
+    - f9051e81ec3e1ba43be8f42201e05219
+    - 129dbf4353628c64ca1d9d3dca29bf32
+    - 39f1341f7be6dc34d9eafe8e85272246
+    - 2b28a22ecdf37c44d9fba8e2da14c111
+    - fdf0b631c4169a34688bbdc4ae159f8a
+    - 530b110ac39f6b3478a0943200ab06ac
+    - af14fb23bccba234ebe2ca3f0b5e4be5
+    - 752bf752b79699b468593f54b51536a5
+    - 9044e80c707e1a9449e3c96714412748
+    - 0ed2979e781cfdc438b17be4a3bebeba
+    - dea50d7684bde024f9e651fcd5890dee
+    - 94b44638beffb3845a768e06114bf13a
+    - 603f02623d133374184fe2c602cfa8ff
+    - 9d742e772d4898d409aee4001b3aca92
+    - 5c5a9bfa82a0b704e97cf78e25d67439
+    - e47fb4e78861063488b8755a17fc7401
+    - daa899227c9640d4da613b16d9804423
+    - 74ffd0bcc3b1bc14e86afd2bdd4871db
+    - 35c7564265f8e7741bd211aac54af9d0
+    - 94c7592c9f9a1d94885e6f196e213059
+    - b7e295ed20176c448af6f386a4785ee3
+    - 629f9659673447647a725a468a3b8df0
+    - eb5afb29505412d49bd6f397b61c469d
+    - 838e933cc2cfa5b4591f4b74a9c5d3fc
+    - c70863fa4ceb4284183e7b71f731c425
+    - 1adf627e9e2ab7c45b0ea919c1c1d75f
+    - b2ed32a62d7a7cb4886dfeb1d1b6b094
+    - 7b99df1738721dd4d863a1489e204178
+    - 81e1cadb2919db642be7f4d8e6cbf88c
+    - 3acccf0ebf815444197b33e4ec5f1f13
+    - 8fda33712bb92ce4297960e103fdc1b3
+    - 3b5bbe71b38e27d40b4aac9f7ef73157
+    - d43203215f3a1604199d7646b979e319
+    - 813bc166b8326214185618ad34b909f4
+    - 3793048fc79f08a4198d1be2f4a6da06
+    - d8b8bc5281b82054f9ce158830aff868
+    - 4ef0894b73ef3094bb125b17ad1d88d4
+    - 3e4b68911fefdd04c9e9c62a54ed4b7d
+    - 5878e72e597db544c9cdb463df646231
+    - a4b0bf68848f8764dae3be310750fcab
+    - b7cc3f114436fd044b2a3f041c7c467c
+    - 2d98a47c74f0c414f82a02afe931c0db
+    - 36acf34f665f4624cab61b40b299ca7a
+    - 8e53891d06bb80647ba7491a7f458c85
+    - 53e2fdc399d61cc4192945502c1b4eec
+    - 7c915535fadd6054ea153b85fabfc92c
+    - 914ee1db3ea851c468d7b8b9a9d094dd
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: bee10b14badc4495a81bc78a0836c8f9, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 2
+  m_DataBuilders:
+  - {fileID: 11400000, guid: de0f9f9dacb674f91bfbe46304aa49d2, type: 2}
+  - {fileID: 11400000, guid: aa656bdafcc38410dbc6c3f6be1e2c96, type: 2}
+  - {fileID: 11400000, guid: 089e3f0ebfa0d4495bf01296a9482172, type: 2}
+  m_ActiveProfileId: dd140fda28136458aac12b5388011c49

@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b105867f015e2eabfff7f30ebdca0945, type: 3}
+  m_Name: DailyTaskData
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  data:
+  - Id: 1
+    Name: Defeat 10 monsters
+    RewardCurrencyKey: Diamond
+    RewardAmount: 10
+    QuestType: EnemyKilled
+    RequireAmount: 10
+  - Id: 2
+    Name: Merge any gear 2 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 10
+    QuestType: MergeCount
+    RequireAmount: 2
+  - Id: 3
+    Name: Win level 1 time
+    RewardCurrencyKey: Diamond
+    RewardAmount: 10
+    QuestType: WinCount
+    RequireAmount: 1
+  - Id: 4
+    Name: Upgrade Gear 1 time
+    RewardCurrencyKey: Diamond
+    RewardAmount: 20
+    QuestType: UpgradeCount
+    RequireAmount: 1
+  - Id: 5
+    Name: Defeat 50 monsters
+    RewardCurrencyKey: Diamond
+    RewardAmount: 20
+    QuestType: EnemyKilled
+    RequireAmount: 50
+  - Id: 6
+    Name: Merge any gear 10 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 15
+    QuestType: MergeCount
+    RequireAmount: 10
+  - Id: 7
+    Name: Win level 2 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 15
+    QuestType: WinCount
+    RequireAmount: 2
+  - Id: 8
+    Name: Merge any gear to level 4
+    RewardCurrencyKey: Diamond
+    RewardAmount: 30
+    QuestType: UpgradeGearToMaxCount
+    RequireAmount: 1
+  - Id: 9
+    Name: Upgrade Gear 3 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 15
+    QuestType: UpgradeCount
+    RequireAmount: 3
+  - Id: 10
+    Name: Use 1 booster
+    RewardCurrencyKey: Diamond
+    RewardAmount: 30
+    QuestType: UserBoosterCount
+    RequireAmount: 1
+  - Id: 11
+    Name: Defeat 100 monsters
+    RewardCurrencyKey: Diamond
+    RewardAmount: 30
+    QuestType: EnemyKilled
+    RequireAmount: 100
+  - Id: 12
+    Name: Merge any gear 10 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 30
+    QuestType: MergeCount
+    RequireAmount: 10
+  - Id: 13
+    Name: Win level 3 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 25
+    QuestType: WinCount
+    RequireAmount: 3
+  - Id: 14
+    Name: Upgrade 3 gears to level 4
+    RewardCurrencyKey: Diamond
+    RewardAmount: 50
+    QuestType: UpgradeGearToMaxCount
+    RequireAmount: 3
+  - Id: 15
+    Name: Use 2 boosters
+    RewardCurrencyKey: Diamond
+    RewardAmount: 50
+    QuestType: UserBoosterCount
+    RequireAmount: 2
+  - Id: 16
+    Name: Upgrade Gear 5 times
+    RewardCurrencyKey: Diamond
+    RewardAmount: 50
+    QuestType: UpgradeCount
+    RequireAmount: 5

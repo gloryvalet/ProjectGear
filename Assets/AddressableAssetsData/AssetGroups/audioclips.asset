@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: audioclips
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: audioclips
+  m_GUID: e89ff350ca3dc409eadb780a3d58a267
+  m_SerializeEntries:
+  - m_GUID: 886d4979955820e43810c0a1ef248a52
+    m_Address: test_shoot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 914ee1db3ea851c468d7b8b9a9d094dd
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e83ffb4f3ff901a41b88e4068857e559
+    m_Address: test_bg
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 7c915535fadd6054ea153b85fabfc92c
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7054297270a5144bacf7fab1fbfeed6
+    m_Address: space_combat_theme
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 53e2fdc399d61cc4192945502c1b4eec
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: be1f226579c2a4867b3a0edb62870182, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 2a2ceb32cdbd64dfbba89af6d356fd07, type: 2}
+    - {fileID: 11400000, guid: 7be0a558d2c65412c91b13a11db83c9f, type: 2}

@@ -1,0 +1,264 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae1c50ae55ee6ce893ffb473f81ec1db, type: 3}
+  m_Name: FragmentData
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  data:
+  - Id: gear_attack_bullet_shooter
+    Order: 1
+    Name: Bullet
+    Description: Fast basic shots
+    UnlockHint: Play More
+    IsFree: 1
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Bullet
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 0
+    UpgradeValue: 10
+  - Id: gear_attack_rocket_launcher_1
+    Order: 2
+    Name: Rocket
+    Description: AoE rocket blast
+    UnlockHint: Play More
+    IsFree: 1
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Rocket
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 0
+    UpgradeValue: 10
+  - Id: gear_attack_ice_slow_1
+    Order: 3
+    Name: Ice Piece
+    Description: Slow & pierce foes
+    UnlockHint: Play More
+    IsFree: 1
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Ice_Spike
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 0
+    UpgradeValue: 10
+  - Id: gear_attack_ice_freeze_1
+    Order: 4
+    Name: Ice Freeze
+    Description: Blast Freeze enemies
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Ice_Ball
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: gear_attack_lightning_1
+    Order: 5
+    Name: Lighting
+    Description: Chain lightning
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Lightning_Ball
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: gear_attack_fire_1
+    Order: 6
+    Name: Fire Ball
+    Description: Heavy AoE damage
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Fire_Ball
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: gear_attack_laser_straight_1
+    Order: 7
+    Name: Laser Straight
+    Description: Piercing laser
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Laser_Straight
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: gear_attack_laser_auto_1
+    Order: 8
+    Name: Laser Auto
+    Description: Auto target laser
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Laser_Auto
+    BaseStatName: Attack
+    BaseStat: 10
+    CalculationFactor: 0.07
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: power_element_gear_1
+    Order: 9
+    Name: Power Element
+    Description: 'Element buff '
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Element_Fire
+    BaseStatName: Element Buff
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: coin_gear_1
+    Order: 10
+    Name: Coin
+    Description: 'Earn more Coin '
+    UnlockHint: Play More
+    IsFree: 1
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Coins
+    BaseStatName: Coin
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 0
+    UpgradeValue: 10
+  - Id: overclock_gear_1
+    Order: 11
+    Name: Overclock
+    Description: Get crazy speed
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Overclock
+    BaseStatName: Time
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: hexa_resonance_gear_1
+    Order: 12
+    Name: Hexa Resonance
+    Description: Chance fire extra bullet
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Resonance
+    BaseStatName: Time
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: healing_gear_1
+    Order: 13
+    Name: Healing
+    Description: Healing by time
+    UnlockHint: Play More
+    IsFree: 1
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Health
+    BaseStatName: Health
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 0
+    UpgradeValue: 10
+  - Id: barrier_gear_1
+    Order: 14
+    Name: Barrier
+    Description: Recivrd shield
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Shield
+    BaseStatName: Shield
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: time_gear_1
+    Order: 15
+    Name: Time
+    Description: Slow down all enermy
+    UnlockHint: Play More
+    IsFree: 0
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Hourglass
+    BaseStatName: Time
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 10
+    UpgradeValue: 10
+  - Id: critical_gear_1
+    Order: 16
+    Name: Critical
+    Description: Chance to deal 200% damage
+    UnlockHint: Play More
+    IsFree: 1
+    BaseShard: 10
+    BaseDiamond: 50
+    MaxLevel: 10
+    IconPath: Icon_Crit
+    BaseStatName: Rate
+    BaseStat: 10
+    CalculationFactor: 0.05
+    UnlockRequirement: 0
+    UpgradeValue: 10

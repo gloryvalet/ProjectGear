@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: ui
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: ui
+  m_GUID: d7ded5f91b4304391a03d9b990242b4d
+  m_SerializeEntries:
+  - m_GUID: 211791c4499b29941814655e87242e5e
+    m_Address: UpgradePopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 6374b3b3f835cd24d8fde959d4c29668
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3bee4771c664f7a4ea81a1e8c69171f3
+    m_Address: UnlockPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 97ec11f1470fe684382ae5b9d95eaef9
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 47aab597fe4b09b419b59cccb6c01913
+    m_Address: RevivePopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e5ce922b886b7ce479e19c1de84936c0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58c4fe3980f4a7b4babe8fb12b365546
+    m_Address: GiveUpPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 01329571ad48f5848ab2d39df6a37387
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c030323d5d91414eb704dd6c18a6f80
+    m_Address: GameResultPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - dd176ea203c100a4eb7d306d97113bfa
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c49e5629f32ce046af4523d7f34bb29
+    m_Address: SpinPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d0b541d7e679ea54f95f560a164161d8
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8fa783d21380fd74a85244d40f2d4379
+    m_Address: AddGearPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 9df5369be04a62e4d8e753cdcb506d75
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95316b725aa60b84f96950c1b236ec2f
+    m_Address: MainScreen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - ccf1b98d8df8d604392b9515a1eb2874
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f49c6160f5f8cf4b9b4d4badb8bb13b
+    m_Address: StoreScreen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 5137a7dcfeb561543bcd24abe77499d2
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4507da6288d12c41aa59886bf2b70c4
+    m_Address: LoadingScreen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - e3d6636e1fecd7642a2fef6ec5fe5be0
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb4f5472cfbbb984c845d8430c7e8304
+    m_Address: FreeGemsPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 8636d6f5e290be24b9523e9e999b59fd
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3ee87435bdc8e44db0efee1e1cecdf7
+    m_Address: StarterPackPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 976d96921c2c03f4ca607081455b7f37
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3798f8ccdbb18c4295ff1ab7136f354
+    m_Address: UpgradeScreen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 776e187687708bf44943d6707ee182ed
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7f013d26523cc844b1fcd1497b76193
+    m_Address: SellSpeedPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 67e730e17ddfd3144b76645041b80a55
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e51dbd09b2b3806448604ed9fc5e21a7
+    m_Address: SettingPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - d5c5f67575a13fa448efced8d4471cbf
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e72af6e9baf27344a847c88126a4dfcd
+    m_Address: BuyAdsBuffPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 30b8e76efa8c02f4cb4859ae676d6edd
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8244cc7dc31471499228d84e17cef50
+    m_Address: DailyTaskPopup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - 6d54d826498c2c04bb600d2a37d8a813
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: be1f226579c2a4867b3a0edb62870182, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fa6cad00c6bfb44e9bdba2fe972f26ee, type: 2}
+    - {fileID: 11400000, guid: cb34433a6a99d454ca583d7a9d1414fc, type: 2}

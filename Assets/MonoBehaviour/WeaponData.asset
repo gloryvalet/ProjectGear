@@ -1,0 +1,504 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5b11828c29d7d82474704c2d416bee6, type: 3}
+  m_Name: WeaponData
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  data:
+  - Id: bullet_shooter_1
+    Name: Demo Piston  1
+    AdddressPath: BulletShooterWeapon
+    AttackBase: 5
+    Speed: 50
+    CanPierce: 0
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 1
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: bullet_shooter_2
+    Name: Demo Piston  2
+    AdddressPath: BulletShooterWeapon
+    AttackBase: 10
+    Speed: 50
+    CanPierce: 0
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 1
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: bullet_shooter_3
+    Name: Demo Piston  3
+    AdddressPath: BulletShooterWeapon
+    AttackBase: 20
+    Speed: 50
+    CanPierce: 0
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 1
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: bullet_shooter_4
+    Name: Demo Piston  4
+    AdddressPath: BulletShooterWeapon
+    AttackBase: 30
+    Speed: 50
+    CanPierce: 0
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 1
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: rocket_laucher_1
+    Name: Demo ShotGun  1
+    AdddressPath: RocketLauncherWeapon
+    AttackBase: 20
+    Speed: 8
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 3
+    EffectId:
+    BulletSize: 1
+  - Id: rocket_laucher_2
+    Name: Demo ShotGun  2
+    AdddressPath: RocketLauncherWeapon
+    AttackBase: 30
+    Speed: 8
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 3
+    EffectId:
+    BulletSize: 1
+  - Id: rocket_laucher_3
+    Name: Demo ShotGun  3
+    AdddressPath: RocketLauncherWeapon
+    AttackBase: 40
+    Speed: 8
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 3
+    EffectId:
+    BulletSize: 1
+  - Id: rocket_laucher_4
+    Name: Demo ShotGun  4
+    AdddressPath: RocketLauncherWeapon
+    AttackBase: 50
+    Speed: 8
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 1
+    CriticalRate: 0
+    PathType: 3
+    EffectId:
+    BulletSize: 1
+  - Id: ice_slow_1
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterSlowWeapon
+    AttackBase: 8
+    Speed: 30
+    CanPierce: 1
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 0.1
+    DamageElements: 2
+    CriticalRate: 10
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: ice_slow_2
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterSlowWeapon
+    AttackBase: 10
+    Speed: 30
+    CanPierce: 1
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 0.1
+    DamageElements: 2
+    CriticalRate: 10
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: ice_slow_3
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterSlowWeapon
+    AttackBase: 12
+    Speed: 30
+    CanPierce: 1
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 0.1
+    DamageElements: 2
+    CriticalRate: 10
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: ice_slow_4
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterSlowWeapon
+    AttackBase: 15
+    Speed: 30
+    CanPierce: 1
+    DamageType: Single
+    Range: 0
+    Duration: 0
+    PenetrationLengthMultiplier: 0.1
+    DamageElements: 2
+    CriticalRate: 10
+    PathType: 0
+    EffectId:
+    BulletSize: 1
+  - Id: ice_freeze_1
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterFreezeWeapon
+    AttackBase: 7
+    Speed: 20
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 2
+    CriticalRate: 0
+    PathType: 0
+    EffectId: freeze_1
+    BulletSize: 2
+  - Id: ice_freeze_2
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterFreezeWeapon
+    AttackBase: 8
+    Speed: 20
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 2
+    CriticalRate: 0
+    PathType: 0
+    EffectId: freeze_1
+    BulletSize: 2
+  - Id: ice_freeze_3
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterFreezeWeapon
+    AttackBase: 9
+    Speed: 20
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 2
+    CriticalRate: 0
+    PathType: 0
+    EffectId: freeze_1
+    BulletSize: 2
+  - Id: ice_freeze_4
+    Name: LaserStraightWeapon
+    AdddressPath: IceShooterFreezeWeapon
+    AttackBase: 10
+    Speed: 20
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 2
+    CriticalRate: 0
+    PathType: 0
+    EffectId: freeze_1
+    BulletSize: 2
+  - Id: fire_1
+    Name: LaserStraightWeapon
+    AdddressPath: FireShooterWeapon
+    AttackBase: 30
+    Speed: 5
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 2
+    EffectId: burn_1
+    BulletSize: 2
+  - Id: fire_2
+    Name: LaserStraightWeapon
+    AdddressPath: FireShooterWeapon
+    AttackBase: 40
+    Speed: 5
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 2
+    EffectId: burn_1
+    BulletSize: 2
+  - Id: fire_3
+    Name: LaserStraightWeapon
+    AdddressPath: FireShooterWeapon
+    AttackBase: 50
+    Speed: 5
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 2
+    EffectId: burn_1
+    BulletSize: 2
+  - Id: fire_4
+    Name: LaserStraightWeapon
+    AdddressPath: FireShooterWeapon
+    AttackBase: 60
+    Speed: 5
+    CanPierce: 1
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 2
+    EffectId: burn_1
+    BulletSize: 2
+  - Id: lightning_1
+    Name: LaserStraightWeapon
+    AdddressPath: LightningShooterWeapon
+    AttackBase: 10
+    Speed: 10
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0.25
+    DamageElements: 4
+    CriticalRate: 0
+    PathType: 0
+    EffectId: lightning_1
+    BulletSize: 1
+  - Id: lightning_2
+    Name: LaserStraightWeapon
+    AdddressPath: LightningShooterWeapon
+    AttackBase: 12
+    Speed: 12
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0.25
+    DamageElements: 4
+    CriticalRate: 0
+    PathType: 0
+    EffectId: lightning_1
+    BulletSize: 1
+  - Id: lightning_3
+    Name: LaserStraightWeapon
+    AdddressPath: LightningShooterWeapon
+    AttackBase: 14
+    Speed: 14
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0.25
+    DamageElements: 4
+    CriticalRate: 0
+    PathType: 0
+    EffectId: lightning_1
+    BulletSize: 1
+  - Id: lightning_4
+    Name: LaserStraightWeapon
+    AdddressPath: LightningShooterWeapon
+    AttackBase: 16
+    Speed: 16
+    CanPierce: 0
+    DamageType: Aoe
+    Range: 3
+    Duration: 0
+    PenetrationLengthMultiplier: 0.25
+    DamageElements: 4
+    CriticalRate: 0
+    PathType: 0
+    EffectId: lightning_1
+    BulletSize: 1
+  - Id: laser_straight_1
+    Name: LaserStraightWeapon
+    AdddressPath: LaserStraightWeapon
+    AttackBase: 1
+    Speed: 200
+    CanPierce: 1
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 1
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 4
+    EffectId:
+    BulletSize: 0.5
+  - Id: laser_straight_2
+    Name: LaserStraightWeapon
+    AdddressPath: LaserStraightWeapon
+    AttackBase: 2
+    Speed: 200
+    CanPierce: 1
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 1
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 4
+    EffectId:
+    BulletSize: 0.5
+  - Id: laser_straight_3
+    Name: LaserStraightWeapon
+    AdddressPath: LaserStraightWeapon
+    AttackBase: 3
+    Speed: 200
+    CanPierce: 1
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 1
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 4
+    EffectId:
+    BulletSize: 0.5
+  - Id: laser_straight_4
+    Name: LaserStraightWeapon
+    AdddressPath: LaserStraightWeapon
+    AttackBase: 4
+    Speed: 200
+    CanPierce: 1
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 1
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 4
+    EffectId:
+    BulletSize: 0.5
+  - Id: laser_auto_1
+    Name: LaserStraightWeapon
+    AdddressPath: LaserAutoTargetWeapon
+    AttackBase: 3
+    Speed: 75
+    CanPierce: 0
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 0.3
+  - Id: laser_auto_2
+    Name: LaserStraightWeapon
+    AdddressPath: LaserAutoTargetWeapon
+    AttackBase: 4
+    Speed: 75
+    CanPierce: 0
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 0.3
+  - Id: laser_auto_3
+    Name: LaserStraightWeapon
+    AdddressPath: LaserAutoTargetWeapon
+    AttackBase: 5
+    Speed: 75
+    CanPierce: 0
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 0.3
+  - Id: laser_auto_4
+    Name: LaserStraightWeapon
+    AdddressPath: LaserAutoTargetWeapon
+    AttackBase: 6
+    Speed: 75
+    CanPierce: 0
+    DamageType: Duration
+    Range: 0
+    Duration: 5
+    PenetrationLengthMultiplier: 0
+    DamageElements: 3
+    CriticalRate: 0
+    PathType: 0
+    EffectId:
+    BulletSize: 0.3
