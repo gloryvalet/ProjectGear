@@ -5,6 +5,7 @@ using Cysharp.Threading.Tasks;
 using Data;
 using GoogleSheetData.Scripts.Configuration;
 using Manager;
+using Screens.Screen;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -20,6 +21,7 @@ namespace Other
 		private static readonly Color Accent = new(0.12f, 0.39f, 0.58f);
 		private static readonly Color Muted = new(0.72f, 0.81f, 0.89f);
 		private static readonly Color Danger = new(0.56f, 0.19f, 0.20f);
+		private const int TestFragmentsPerGear = 5000;
 		private const string StartupScenePath = "Assets/Scenes/1.LoadingScene.unity";
 		private const string ClearOnExitKey = "ProjectGear.Gm.ClearOnExit";
 		private const string RestoreSceneKey = "ProjectGear.Gm.RestoreScene";
@@ -39,6 +41,7 @@ namespace Other
 		private InputField wave;
 		private InputField count;
 		private Button coins;
+		private Button grantFragments;
 		private Button enterLevel;
 		private Button previousLevel;
 		private Button nextLevel;
@@ -179,9 +182,10 @@ namespace Other
 
 			win = MakeButton(panel, "胜利结算", new Rect(20, 569, 211, 43), () => FinishBattle(true), ButtonFill);
 			lose = MakeButton(panel, "失败结算", new Rect(243, 569, 213, 43), () => FinishBattle(false), ButtonFill);
-			MakeButton(panel, "清除存档", new Rect(20, 624, 436, 43),
+			grantFragments = MakeButton(panel, "加全部齿轮碎片", new Rect(20, 624, 211, 43), AddAllGearFragments, ButtonFill);
+			MakeButton(panel, "清除存档", new Rect(243, 624, 213, 43),
 				() => clearConfirmation.gameObject.SetActive(true), Danger);
-			feedback = MakeText(panel, "钻石、水晶、体力和领奖会写入试玩存档。", new Rect(20, 674, 436, 43),
+			feedback = MakeText(panel, "资源、齿轮碎片和领奖会写入试玩存档。", new Rect(20, 674, 436, 43),
 				17, TextAnchor.MiddleLeft, Muted);
 		}
 
@@ -298,6 +302,7 @@ namespace Other
 				: "战斗 · 进入关卡后可用";
 
 			coins.interactable = inBattleScene;
+			grantFragments.interactable = data && data.FragmentData && data.FragmentData.data.Count > 0;
 			enterLevel.interactable = inMain && data.GameData?.AdsBuff != null;
 			previousLevel.interactable = inMain && levelIndex > 0;
 			nextLevel.interactable = inMain && levelIndex + 1 < levels.Length;
@@ -330,6 +335,28 @@ namespace Other
 			UserData.Save();
 			feedback.text = $"{label}余额 {UserData.GetCurrency(key)}";
 			Refresh();
+		}
+
+		private void AddAllGearFragments()
+		{
+			if (!grantFragments.interactable)
+				return;
+
+			var fragments = data.FragmentData.data;
+			foreach (var record in fragments)
+			{
+				int current = UserData.GetFragment(record.Id);
+				int added = (int)Math.Min(TestFragmentsPerGear, (long)int.MaxValue - current);
+				UserData.AddFragment(record.Id, added);
+			}
+			UserData.Save();
+
+			FindFirstObjectByType<MainScreen>()?.CheckToActiveUpgradeDot();
+			FindFirstObjectByType<UpgradeScreen>()?.RefreshItems();
+			FindFirstObjectByType<UnlockPopup>()?.RefreshFragmentBalance();
+			FindFirstObjectByType<UpgradePopup>()?.RefreshFragmentBalance();
+
+			feedback.text = $"已发放 {fragments.Count} 种齿轮碎片，每种最多 {TestFragmentsPerGear} 枚。";
 		}
 
 		private void AddBattleCoins()

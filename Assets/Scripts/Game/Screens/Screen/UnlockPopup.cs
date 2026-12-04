@@ -78,6 +78,12 @@ namespace Screens.Screen
 			tmpDescription.text = record.Description;
 			imgIcon.sprite = data.Icon;
 			imgIcon.SetNativeSize();
+			RefreshFragmentBalance();
+		}
+
+		internal void RefreshFragmentBalance()
+		{
+			var record = data.FragmentRecord;
 			int count = UserData.GetFragment(record.Id);
 			bool canUnlock = count >= record.UnlockRequirement;
 			tmpLocking.text = canUnlock ? string.Empty : $"{count}/{record.UnlockRequirement}";

@@ -92,6 +92,13 @@ namespace Screens.Screen
 			}).Forget();
 		}
 
+		internal void RefreshItems()
+		{
+			foreach (var item in spawnedItems)
+				item.Refresh();
+			RebuildSections();
+		}
+
 		private void RebuildSections()
 		{
 			LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)unlockItemContainer);

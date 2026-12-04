@@ -154,6 +154,9 @@ namespace Manager
 		{
 			if (enemyHolder)
 				enemyHolder.localPosition += Vector3.up * 15f;
+
+			if (!callNextPhase && gamePlaySessionData.enemyPacks.Count == 0)
+				AdvanceClearedPhase(GamePlayManager.Instance).Forget();
 		}
 
 		private void MoveEnemyDown()
@@ -648,6 +651,8 @@ namespace Manager
 
 		private async UniTask AdvanceClearedPhase(GamePlayManager gameplay)
 		{
+			var session = gamePlaySessionData;
+			int generation = phaseGeneration;
 #if UNITY_EDITOR
 			int gmRevision = gmWaveRevision;
 #endif
@@ -658,8 +663,9 @@ namespace Manager
 				return;
 #endif
 
-			// A death can still be waiting after the next wave has started.
-			if (!this || !gameplay || callNextPhase || gamePlaySessionData.enemyPacks.Count != 0)
+			// An enemy reaching the defense line can both clear the wave and trigger a loss.
+			if (!IsCurrentPhase(session, generation) || !gameplay || callNextPhase ||
+				session.HasTriggeredLoss || session.enemyPacks.Count != 0)
 				return;
 
 			callNextPhase = true;

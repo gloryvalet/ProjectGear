@@ -95,6 +95,8 @@ namespace Data
 
 		private bool isLose;
 
+		internal bool HasTriggeredLoss => isLossTriggered;
+
 		public bool IsSpeeding => !Mathf.Approximately(gameTimeScale, 1f);
 
 		public float CoreGearDuration

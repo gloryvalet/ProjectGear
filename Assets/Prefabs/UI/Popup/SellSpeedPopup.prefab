@@ -1228,7 +1228,7 @@ MonoBehaviour:
   gemBonus: 0
   higherProductId: 0
   lowerPack: {fileID: 0}
-  defaultPrice: $0.99
+  defaultPrice:
 --- !u!224 &224726790013014859
 RectTransform:
   serializedVersion: 2

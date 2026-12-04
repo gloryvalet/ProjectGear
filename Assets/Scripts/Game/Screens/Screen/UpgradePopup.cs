@@ -78,9 +78,8 @@ namespace Screens.Screen
 			UserData.PayCurrency(requireDiamond, "Diamond");
 			UserData.AddFragmentLevel(record.Id, 1, record.MaxLevel);
 			data.Level = UserData.GetFragmentLevel(record.Id);
-			data.Fragment = UserData.GetFragment(record.Id);
 			data.OnUpgrade?.Invoke();
-			InitData();
+			RefreshFragmentBalance();
 			manager.GameData.UpgradeCount++;
 		}
 
@@ -88,6 +87,12 @@ namespace Screens.Screen
 		{
 			if (!GameDataManager.Instance.GameData.IsDoubleClick())
 				CloseScreen();
+		}
+
+		internal void RefreshFragmentBalance()
+		{
+			data.Fragment = UserData.GetFragment(data.FragmentRecord.Id);
+			InitData();
 		}
 
 		private void InitData()

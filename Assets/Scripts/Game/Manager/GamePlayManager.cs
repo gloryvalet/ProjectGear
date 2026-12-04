@@ -103,7 +103,7 @@ namespace Manager
 
 		public void ShowLossResult(GamePlaySessionData session)
 		{
-			if (!isLossResultShowing && session.levelRecord != null)
+			if (!isWinResultShowing && !isLossResultShowing && session.levelRecord != null)
 			{
 				isLossResultShowing = true;
 				OpenResultPopup(session.levelRecord, false);
@@ -123,7 +123,7 @@ namespace Manager
 
 		public void NextPhase()
 		{
-			if (isWinResultShowing)
+			if (isWinResultShowing || gamePlaySessionData.HasTriggeredLoss)
 				return;
 
 			enemyManager.ClearPhaseTargets();
@@ -135,6 +135,7 @@ namespace Manager
 			}
 
 			isWinResultShowing = true;
+			gamePlaySessionData.isBattle = false;
 
 			LevelRecord nextLevel = gameDataManager.GetNextLevelByOrder(gamePlaySessionData.levelRecord.Order);
 			UserData.SetUserLevelOrder(nextLevel.Order);
@@ -285,8 +286,7 @@ namespace Manager
 
 		private void SetX2()
 		{
-			gamePlaySessionData.gameTimeScale = 2f;
-			gamePlaySessionData.SetTimeScale();
+			SetBattleSpeed(2f, showSpeed: true);
 		}
 
 		private void SetBattleSpeed(float speed, bool showSpeed)
@@ -420,6 +420,9 @@ namespace Manager
 
 		private void ExceptHealth(int damage)
 		{
+			if (isWinResultShowing)
+				return;
+
 			if (gamePlaySessionData.currentShield > 0)
 			{
 				int absorbed = Mathf.Min(gamePlaySessionData.currentShield, damage);

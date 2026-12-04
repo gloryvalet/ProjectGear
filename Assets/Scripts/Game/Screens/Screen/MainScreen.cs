@@ -340,7 +340,7 @@ namespace Screens.Screen
 			tmpDailyTaskReward.text = displayed.RewardAmount.ToString();
 		}
 
-		private void CheckToActiveUpgradeDot()
+		internal void CheckToActiveUpgradeDot()
 		{
 			var records = GameDataManager.Instance.FragmentData.data;
 			upgradeDot.SetActive(records.Exists(record =>

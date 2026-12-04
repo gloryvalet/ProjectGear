@@ -19,6 +19,12 @@ namespace Other
 
 		private void Update()
 		{
+			if (!grid || !gridRect || columns <= 0)
+				return;
+
+			float availableWidth = gridRect.rect.width - 2f * padding - (columns - 1) * spacing;
+			float cellWidth = Mathf.Max(availableWidth / columns, minCellSize);
+			grid.cellSize = new Vector2(cellWidth, cellWidth * 1.355f);
 		}
 	}
 }
