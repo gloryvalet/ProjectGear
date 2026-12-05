@@ -1,4 +1,4 @@
-#if UNITY_ANDROID
+#if UNITY_ANDROID && UNITY_6000_0_OR_NEWER
 using System;
 using System.IO;
 using System.Linq;

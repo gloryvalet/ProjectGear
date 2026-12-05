@@ -4,14 +4,14 @@ ProjectGear 是一款齿轮配装策略游戏。玩家在棋盘上布置核心�
 
 ## 打开工程
 
-使用 Unity **6000.3.29f1** 打开本目录。公开仓库的检出副本需要先通过下列渠道获取项目使用的第三方依赖，再打开 `Assets/Scenes/1.LoadingScene.unity` 并点击 **Play**。
+使用 Unity **2022.3.62f3** 打开本目录。公开仓库的检出副本需要先通过下列渠道获取项目使用的第三方依赖，再打开 `Assets/Scenes/1.LoadingScene.unity` 并点击 **Play**。
 
 | 依赖 | 获取渠道 |
 | --- | --- |
 | DOTween Pro（含 DOTween） | [Demigiant](https://dotween.demigiant.com/pro.php) |
 | Odin Inspector | [Sirenix](https://odininspector.com/) |
 | All In 1 Sprite Shader | [Unity Asset Store](https://assetstore.unity.com/packages/vfx/shaders/all-in-1-sprite-shader-156513) |
-| Spine Unity Runtime | [Esoteric Software](https://esotericsoftware.com/spine-unity-download) |
+| Spine Unity Runtime 4.2 | [Esoteric Software](https://esotericsoftware.com/spine-unity-download) |
 | Hovl Studio 激光特效 | [Hovl Studio](https://assetstore.unity.com/publishers/28391) |
 
 现有场景与预制件使用 Unity GUID 引用资源。若官方依赖的导入路径或 GUID 与原工作副本不同，需要在 Unity 中重新关联对应组件、材质和着色器。

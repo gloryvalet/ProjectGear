@@ -35,7 +35,7 @@ MonoBehaviour:
     m_StrikethroughOffset: 88.8
     m_StrikethroughThickness: 18.310547
     m_TabWidth: 110
-  m_Material: {fileID: 2100000, guid: 7e158d72673c500469ab6d28ecd9fc6d, type: 2}
+  material: {fileID: 2100000, guid: 7e158d72673c500469ab6d28ecd9fc6d, type: 2}
   m_SourceFontFileGUID: 96773bda0aaa98b4e9ddc4a72b1cb708
   m_CreationSettings:
     sourceFontFileName:

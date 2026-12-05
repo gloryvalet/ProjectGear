@@ -35,7 +35,7 @@ MonoBehaviour:
     m_StrikethroughOffset: 0
     m_StrikethroughThickness: 0
     m_TabWidth: 0
-  m_Material: {fileID: 2100000, guid: 301a5a3bb6ad0d34d8fd87c0407fc1a2, type: 2}
+  material: {fileID: 2100000, guid: 301a5a3bb6ad0d34d8fd87c0407fc1a2, type: 2}
   spriteSheet: {fileID: 2800000, guid: e68fc9e754de74b56a647a173254a8fc, type: 2}
   m_SpriteCharacterTable:
   - m_ElementType: 2
