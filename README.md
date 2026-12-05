@@ -16,6 +16,18 @@ ProjectGear 是一款齿轮配装策略游戏。玩家在棋盘上布置核心�
 
 现有场景与预制件使用 Unity GUID 引用资源。若官方依赖的导入路径或 GUID 与原工作副本不同，需要在 Unity 中重新关联对应组件、材质和着色器。
 
+### 从团队工作副本补齐依赖
+
+Windows 首次检出后，如果 Console 报 `DG.Tweening`、`Spine.Unity` 或 `Sirenix.OdinInspector` 缺失，可用下列命令从已获相应授权、在同一 Unity 版本下跑通的 ProjectGear 副本补齐依赖。公开仓库提供工具和文件清单，插件本体请通过团队授权渠道或上表的官方渠道获取。
+
+关闭 Unity，在新检出的工程根目录用 PowerShell 运行以下命令（需要 Python 3），将路径换成可访问的工作副本根目录。
+
+```powershell
+py -3 .\Tools\restore-unity-dependencies.py "D:\TeamShare\ProjectGear"
+```
+
+也可使用保持原有目录结构的依赖目录作为来源，其中需包含 `ProjectSettings/ProjectVersion.txt` 和 [依赖清单](Tools/unity-dependencies.txt) 所列文件。工具会保留 `.meta`，遇到来源缺文件或目标已有不同版本的文件时会在复制前报出路径。完成后用 **2022.3.62f3** 重新打开工程，等 Unity 导入并编译。
+
 ## Unity 工程索引
 
 以下路径相对于工程根目录。
