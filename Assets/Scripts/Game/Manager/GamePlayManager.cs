@@ -268,9 +268,9 @@ namespace Manager
 			if (UserData.SpeedAvailable(out float speed))
 			{
 				if (gamePlaySessionData.IsSpeeding)
-					SetBattleSpeed(1f, showSpeed: false);
+					SetBattleSpeed(1f);
 				else
-					SetBattleSpeed(speed, showSpeed: true);
+					SetBattleSpeed(speed);
 				return;
 			}
 
@@ -281,23 +281,19 @@ namespace Manager
 		private void ApplySpeed()
 		{
 			if (UserData.SpeedAvailable(out float speed))
-				SetBattleSpeed(speed, showSpeed: true);
+				SetBattleSpeed(speed);
 		}
 
 		private void SetX2()
 		{
-			SetBattleSpeed(2f, showSpeed: true);
+			SetBattleSpeed(2f);
 		}
 
-		private void SetBattleSpeed(float speed, bool showSpeed)
+		private void SetBattleSpeed(float speed)
 		{
 			gamePlaySessionData.gameTimeScale = speed;
 			if (gamePlayUIView && gamePlayUIView.tmpSpeed)
-			{
-				gamePlayUIView.tmpSpeed.gameObject.SetActive(showSpeed);
-				if (showSpeed)
-					gamePlayUIView.tmpSpeed.text = $"X{speed}";
-			}
+				gamePlayUIView.tmpSpeed.text = $"X{speed:0.#}";
 			gamePlaySessionData.SetTimeScale();
 		}
 
@@ -341,14 +337,15 @@ namespace Manager
 				float fill = required > 0 ? (float)(session.gamePlayExperience % required) / required : 0f;
 				gamePlayUIView.imgLevelFill.DOFillAmount(fill, 0.35f).SetLink(gamePlayUIView.imgLevelFill.gameObject);
 			}
+			gamePlayUIView.SetDifficulty(level.DifficultyType);
 			gamePlayUIView.UpdateTmpPower();
 			if (gamePlayUIView.tmpRound && level.Phases != null)
-				gamePlayUIView.tmpRound.text = $"ROUND {session.currentPhaseIndex + 1}/{level.Phases.Count}";
+				gamePlayUIView.tmpRound.text = $"WAVE {session.currentPhaseIndex + 1}/{level.Phases.Count}";
 		}
 
 		public void InitUITakeDamage()
 		{
-			gamePlayUIView.tmpHealth.text = gamePlaySessionData.currentHealth.ToString();
+			gamePlayUIView.tmpHealth.text = $"{gamePlaySessionData.currentHealth}/{gamePlaySessionData.baseHealth}";
 			gamePlayUIView.imgShield.gameObject.SetActive(gamePlaySessionData.currentShield > 0);
 			gamePlayUIView.tmpShield.text = gamePlaySessionData.currentShield.ToString();
 			gamePlayUIView.imgHealthFill.DOFillAmount(

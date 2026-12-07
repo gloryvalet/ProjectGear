@@ -16,6 +16,8 @@ namespace GamePlay
 
 		public GameObject bossWarning;
 
+		[SerializeField] private TextMeshProUGUI tmpTitle;
+
 		public TextMeshProUGUI tmpRound;
 
 		public CanvasGroup hardFade;
@@ -32,7 +34,9 @@ namespace GamePlay
 			UsePlayModeMaterial();
 #endif
 			var level = GameDataManager.Instance.GamePlaySessionData.levelRecord;
-			tmpRound.text = $"{level.Phases.Count} Round";
+			if (tmpTitle)
+				tmpTitle.text = $"LEVEL {level.Order}";
+			tmpRound.text = level.Phases.Count == 1 ? "1 WAVE" : $"{level.Phases.Count} WAVES";
 			canvasGroup.alpha = 0f;
 			textGroup.alpha = 0f;
 			bossWarning.SetActive(false);

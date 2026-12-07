@@ -1,6 +1,7 @@
 using Cysharp.Threading.Tasks;
 using Data;
 using GoogleSheetData.Scripts.Configuration;
+using Manager;
 using Screens.Screen;
 using TMPro;
 using UnityEngine;
@@ -59,12 +60,14 @@ namespace Other
 			btnUnlock.onClick.AddListener(OnClickUnlock);
 			btnUpgrade.onClick.AddListener(OnClickUpgrade);
 			Refresh();
-			LoadIcon(record.IconPath).Forget();
+			LoadIcon(record).Forget();
 		}
 
-		private async UniTask LoadIcon(string address)
+		private async UniTask LoadIcon(FragmentRecord record)
 		{
-			Sprite icon = await AddressableHelper.LoadAsset<Sprite>(address);
+			Sprite icon = ZombieBattleArt.Glyph(record.Id);
+			if (!icon)
+				icon = await AddressableHelper.LoadAsset<Sprite>(record.IconPath);
 			if (!this || !gameObject.activeSelf || !icon)
 				return;
 

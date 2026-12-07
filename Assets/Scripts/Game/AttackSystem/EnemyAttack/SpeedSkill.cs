@@ -1,7 +1,6 @@
 using AttackSystem.EnemyAttack.Common;
 using Cysharp.Threading.Tasks;
 using Data;
-using DG.Tweening;
 using Manager;
 using UnityEngine;
 
@@ -10,6 +9,7 @@ namespace AttackSystem.EnemyAttack
 	public class SpeedSkill : BaseEnemySkill
 	{
 		private GamePlaySessionData gamePlaySessionData;
+		private bool boostStarted;
 
 		public override void InitSkill(EnemyPack enemyPack)
 		{
@@ -26,30 +26,25 @@ namespace AttackSystem.EnemyAttack
 			if (canceled || !isInitialized)
 				return;
 
-			base.CastSkill();
-			if (!CanSpeed())
+			if (!boostStarted)
 			{
-				DestroySkill();
-				return;
+				boostStarted = enemyManager && CanSpeed() &&
+					enemyPack.StartSpeedBoost(this, 3f * enemyManager.moveDistance, 1f);
+				if (!boostStarted)
+				{
+					DestroySkill();
+					return;
+				}
 			}
 
-			float destination = enemyPack.center.localPosition.y - 3f * enemyManager.moveDistance;
-			enemyPack.enemy.transform.DOLocalMoveY(destination, 1f)
-				.SetId(this)
-				.OnUpdate(() =>
-				{
-					if (enemyPack.tmpHealth)
-						enemyPack.tmpHealth.transform.position = enemyPack.center.position;
-				})
-				.OnComplete(DestroySkill);
+			base.CastSkill();
 		}
 
 		private bool CanSpeed()
 		{
 			for (int offset = 1; offset <= 3; offset++)
 			{
-				var cell = enemyManager.gridManager.GetPointPack(enemyPack.gridPosition + Vector2Int.right * offset);
-				if (cell != null && cell.isFill)
+				if (enemyManager.gridManager.IsOccupied(enemyPack.gridPosition + Vector2Int.right * offset))
 					return false;
 			}
 			return true;
@@ -60,13 +55,13 @@ namespace AttackSystem.EnemyAttack
 			if (!this || !isInitialized)
 				return;
 
-			DOTween.Kill(this);
+			enemyPack?.StopSpeedBoost(this);
 			base.DestroySkill();
 		}
 
 		private void OnDestroy()
 		{
-			DOTween.Kill(this);
+			enemyPack?.StopSpeedBoost(this);
 			DetachFromEnemy();
 		}
 	}

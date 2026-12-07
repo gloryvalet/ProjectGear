@@ -20,7 +20,7 @@ namespace Manager
 
 		public float moveDuration = 2f;
 
-		private float currentDuration;
+		private float movementProgress;
 
 		public float moveDistance = 0.85f;
 
@@ -58,7 +58,6 @@ namespace Manager
 		[SerializeField]
 		private Camera cam;
 
-		private Tween moveTween;
 
 		public GridManager gridManager;
 
@@ -79,10 +78,12 @@ namespace Manager
 		private readonly List<DurationEnemy> listDurationEnemyDamage = new List<DurationEnemy>(256);
 		private GameManager gameTickManager;
 		private FreezeEffect freezeEffect;
+		private EnemyMissingFeedback missingFeedback;
 
 		private void Awake()
 		{
 			BindGameData(GameDataManager.Instance);
+			missingFeedback = new EnemyMissingFeedback(transform);
 		}
 
 		private void BindGameData(GameDataManager manager)
@@ -101,7 +102,7 @@ namespace Manager
 
 		private void OnDestroy()
 		{
-			moveTween?.Kill();
+			missingFeedback?.Dispose();
 			gameTickManager?.RemoveTick(this);
 		}
 
@@ -135,61 +136,88 @@ namespace Manager
 
 		private void UpdateEnemyMovement()
 		{
-			if (gamePlaySessionData == null || !gamePlaySessionData.isBattle || gamePlaySessionData.isDead)
-			{
+			var session = gamePlaySessionData;
+			if (session == null || !session.isBattle || session.isDead)
 				return;
+
+			float deltaTime = Time.deltaTime;
+			float stepDuration = Mathf.Max(0.01f, moveDuration + (session.buffStats?.EnemyMoveDebuff ?? 0f));
+			float stepProgress = deltaTime / stepDuration;
+			float advance = moveDistance * stepProgress;
+			List<EnemyPack> enemies = session.enemyPacks;
+			bool occupancyChanged = false;
+
+			foreach (EnemyPack enemy in enemies)
+			{
+				if (freezeEffect?.IsFrozen(enemy) == true)
+					continue;
+
+				occupancyChanged |= AdvanceEnemy(enemy, advance + enemy.TakeSpeedAdvance(deltaTime));
 			}
 
-			if (currentDuration > 0f)
+			if (occupancyChanged)
+				RefreshEnemyOccupancy();
+
+			var gameplay = GamePlayManager.Instance;
+			if (gameplay && dealDamagePosition)
 			{
-				currentDuration -= Time.deltaTime;
-				return;
+				// TakeDamage can remove the crossed enemy and change the battle state.
+				for (int index = enemies.Count - 1; index >= 0 && !session.isDead; index--)
+				{
+					if (index < enemies.Count && enemies[index].enemy.transform.position.y < dealDamagePosition.position.y)
+						gameplay.TakeDamage(enemies[index]);
+				}
 			}
 
-			MoveEnemyDown();
-			currentDuration = moveDuration + (gamePlaySessionData.buffStats?.EnemyMoveDebuff ?? 0f);
+			// Move-based skills retain their original interval while position advances every frame.
+			movementProgress += stepProgress;
+			while (movementProgress >= 1f && session.isBattle && !session.isDead)
+			{
+				movementProgress -= 1f;
+				onMoveDownAction?.Invoke();
+			}
 		}
 
 		public void MoveFormationForRevive()
 		{
-			if (enemyHolder)
-				enemyHolder.localPosition += Vector3.up * 15f;
+			foreach (EnemyPack enemy in gamePlaySessionData.enemyPacks)
+			{
+				if (freezeEffect?.IsFrozen(enemy) != true)
+					AdvanceEnemy(enemy, -15f);
+			}
 
+			RefreshEnemyOccupancy();
 			if (!callNextPhase && gamePlaySessionData.enemyPacks.Count == 0)
 				AdvanceClearedPhase(GamePlayManager.Instance).Forget();
 		}
 
-		private void MoveEnemyDown()
+		private bool AdvanceEnemy(EnemyPack enemy, float distance)
 		{
-			moveTween = enemyHolder.DOMoveY(enemyHolder.position.y - moveDistance, 0.5f)
-				.OnComplete(() =>
-				{
-					var gameplay = GamePlayManager.Instance;
-					if (gameplay != null)
-					{
-						// A crossing enemy is removed immediately, so the next index skips the enemy that shifted into its place.
-						List<EnemyPack> packs = gamePlaySessionData.enemyPacks;
-						for (int index = 0; index < packs.Count; index++)
-						{
-							EnemyPack enemy = packs[index];
-							if (enemy.enemy.transform.position.y < dealDamagePosition.position.y)
-							{
-								gameplay.TakeDamage(enemy);
-							}
-						}
-					}
+			Transform root = enemy.enemy.transform;
+			root.position += Vector3.down * distance;
+			enemy.AnimateWalk(distance);
 
-					onMoveDownAction?.Invoke();
-				});
+			Transform label = enemy.tmpHealth.transform;
+			label.position = enemy.spriteRenderer.transform.position + enemy.healthOffset;
+
+			int row = gridManager.GetRowAtPosition(root.position, enemy.gridPosition);
+			if (row == enemy.gridPosition.x)
+				return false;
+
+			enemy.gridPosition = new Vector2Int(row, enemy.gridPosition.y);
+			return true;
+		}
+
+		private void RefreshEnemyOccupancy()
+		{
+			gridManager.ResetAllGrid();
+			foreach (EnemyPack enemy in gamePlaySessionData.enemyPacks)
+				gridManager.FillEnemy(enemy.gridPosition, enemy.record.Size);
 		}
 
 		private void ResetPhase()
 		{
-			if (moveTween != null)
-			{
-				moveTween.Kill();
-			}
-
+			movementProgress = 0f;
 			gridManager.Reset();
 			enemyHolder.localPosition = Vector3.zero;
 			ClearPhaseTargets();
@@ -321,7 +349,8 @@ namespace Manager
 		}
 #endif
 
-		private void SpawnEnemy(EnemyRecord record, GameObject prefab, Vector2Int position, int? groupIndex = null, int? summonedSortingOrder = null)
+		private void SpawnEnemy(EnemyRecord record, GameObject prefab, Vector2Int position, int? groupIndex = null,
+			int? summonedSortingOrder = null, Vector3? summonedPosition = null)
 		{
 			GameObject enemy = prefab.Spawn(parent: enemyHolder);
 			var labelTemplate = (Component)tmpHealthPrefab;
@@ -333,11 +362,15 @@ namespace Manager
 
 			SpriteRenderer sprite = enemy.transform.Find("icon").GetComponent<SpriteRenderer>();
 			Transform center = enemy.transform.Find("center");
-			sprite.transform.localPosition = prefab.transform.Find("icon").localPosition;
+			Transform prefabVisual = prefab.transform.Find("icon");
+			sprite.transform.localPosition = prefabVisual.localPosition;
+			sprite.transform.localRotation = prefabVisual.localRotation;
+			sprite.flipX = prefab.GetComponentInChildren<SpriteRenderer>().flipX;
 			center.localPosition = prefab.transform.Find("center").localPosition;
 			sprite.sortingOrder = summonedSortingOrder ?? position.x * (gridManager.rows - position.y) + position.x;
 			EnemyAsset asset = GetSpriteBySize(record.Size);
-			sprite.sprite = asset.sprite;
+			Sprite zombieSprite = ZombieBattleArt.Enemy(record, asset.sprite);
+			sprite.sprite = zombieSprite ? zombieSprite : asset.sprite;
 			int collisionIndex = gamePlaySessionData.enemiesCenters.Count;
 			var pack = new EnemyPack
 			{
@@ -347,22 +380,23 @@ namespace Manager
 				currentHealth = record.MaxHp,
 				tmpHealth = health,
 				spriteRenderer = sprite,
-				stacks = AddStack(record.Stack, sprite, 0.15f, center),
+				stacks = zombieSprite ? new List<GameObject>() : AddStack(record.Stack, sprite, 0.15f, center),
+				hasZombieArt = zombieSprite != null,
 				healthPerStack = (float)record.MaxHp / record.Stack,
 				asset = asset
 			};
+			pack.InitializeWalk(zombieSprite, collisionIndex);
+			pack.InitializeHealthBar();
 			gamePlaySessionData.enemiesCenters.Add(center);
 			gamePlaySessionData.SetEnemyCollisionRadius(groupIndex ?? collisionIndex, record.BodyRange);
 			gamePlaySessionData.enemyPacks.Add(pack);
-			if (!string.IsNullOrEmpty(record.SkillId))
-			{
-				InitEnemySkill(pack, record.SkillId);
-			}
-
-			if (summonedSortingOrder.HasValue)
-				PositionEnemy(pack, gridManager.GetPointPack(position), 0f);
+			if (summonedPosition.HasValue)
+				PositionEnemy(pack, position, summonedPosition.Value, 0f);
 			else
 				FillBySize(pack, position);
+
+			if (!string.IsNullOrEmpty(record.SkillId))
+				InitEnemySkill(pack, record.SkillId);
 		}
 
 		internal void SpawnFortressChildren(EnemyPack parent, string childEnemyId, GameObject spawnEffect)
@@ -383,25 +417,28 @@ namespace Manager
 
 			var session = gamePlaySessionData;
 			int generation = phaseGeneration;
+			Vector2Int position = parent.gridPosition;
 			GameObject prefab = await AddressableHelper.LoadAsset<GameObject>(record.PrefabPath);
 			if (!IsCurrentPhase(session, generation) || !prefab)
 				return;
 
-			Vector2Int position = parent.gridPosition;
+			float defenseY = dealDamagePosition ? dealDamagePosition.position.y : float.NegativeInfinity;
 			var cells = count.HasValue
-				? gridManager.FindNearEmptyPoint(position, count.Value)
-				: gridManager.FindFrontEmptyPoint(position);
+				? gridManager.FindNearEmptyCells(position, count.Value, defenseY)
+				: gridManager.FindFrontEmptyCells(position, defenseY);
 			int sortingOrder = gridManager.rows * gridManager.columns;
-			foreach (var cell in cells)
+			foreach (Vector2Int cell in cells)
 			{
-				if (!count.HasValue && (!cell.point || session.enemyPacks.Exists(pack =>
-					pack.gridPosition == cell.pos && pack.enemy.activeSelf)))
+				if (!gridManager.TryGetCellPosition(cell, out Vector3 worldPosition))
 					continue;
 
+				gridManager.FillEnemy(cell, record.Size);
 				sortingOrder -= 10;
 				if (spawnEffect)
-					PlayDetachedSkillEffect(spawnEffect, (Vector2)cell.point.transform.position);
-				SpawnEnemy(record, prefab, cell.pos, summonedSortingOrder: sortingOrder);
+					PlayDetachedSkillEffect(spawnEffect, worldPosition);
+				else if (count.HasValue)
+					missingFeedback.SplitLanding(worldPosition);
+				SpawnEnemy(record, prefab, cell, summonedSortingOrder: sortingOrder, summonedPosition: worldPosition);
 			}
 		}
 
@@ -439,6 +476,9 @@ namespace Manager
 				return;
 
 			var skill = Instantiate(prefab);
+			Sprite badge = ZombieBattleArt.Skill(skillID);
+			if (badge && skill.icon && skill.icon.TryGetComponent(out SpriteRenderer skillIcon))
+				skillIcon.sprite = badge;
 			if (!enemyPack.skill)
 				enemyPack.skill = skill;
 			skill.InitSkill(enemyPack);
@@ -450,6 +490,11 @@ namespace Manager
 			effect.transform.position = position;
 			effect.SetActive(true);
 			effect.Despawn(2f);
+		}
+
+		internal void PlayShieldBreak(Vector3 position, int size)
+		{
+			missingFeedback.ShieldBreak(position, size);
 		}
 
 		private bool GetPosBySize(int size, out Vector2Int point)
@@ -494,20 +539,21 @@ namespace Manager
 				return;
 			}
 
-			PositionEnemy(enemyPack, cell, FindYOffset(enemyPack.record.Size));
+			PositionEnemy(enemyPack, cell.pos, cell.point.transform.position, FindYOffset(enemyPack.record.Size));
 			cell.isFill = true;
 		}
 
-		private static void PositionEnemy(EnemyPack enemyPack, PointPack cell, float sizeOffset)
+		private static void PositionEnemy(EnemyPack enemyPack, Vector2Int cell, Vector3 origin, float sizeOffset)
 		{
-			Vector3 origin = cell.point.transform.position;
 			enemyPack.enemy.transform.position = origin;
 
 			Vector3 labelPosition = origin + new Vector3(0f, sizeOffset + enemyPack.record.Stack * 0.15f, 0f);
+			if (enemyPack.hasZombieArt)
+				labelPosition.y = enemyPack.spriteRenderer.bounds.max.y + 0.24f;
 			Transform healthLabel = ((Component)enemyPack.tmpHealth).transform;
 			healthLabel.position = labelPosition;
 			enemyPack.healthOffset = healthLabel.position - enemyPack.spriteRenderer.transform.position;
-			enemyPack.gridPosition = cell.pos;
+			enemyPack.gridPosition = cell;
 		}
 
 		public List<GameObject> AddStack(int stack, SpriteRenderer sprite, float offsetY, Transform center)
@@ -640,8 +686,8 @@ namespace Manager
 
 			var gameplay = GamePlayManager.Instance;
 			gameplay?.ClaimKillReward(enemyPack.record, enemyPack.center.position);
+			RefreshEnemyOccupancy();
 			onEnemyDeadAction?.Invoke(enemyPack);
-			gridManager.ReleasePoint(enemyPack);
 			RecycleEnemyResources(enemyPack, keepDefeatedRoot: true);
 			if (Application.isPlaying)
 			{

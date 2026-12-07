@@ -11,9 +11,15 @@ namespace AttackSystem.EnemyAttack
 
 		public override void CastSkill()
 		{
+			if (!enemyManager || string.IsNullOrEmpty(childEnemyId))
+				return;
+
+			Transform entry = enemyManager.startPosition;
+			if (entry && enemyPack.spriteRenderer.bounds.max.y > entry.position.y)
+				return;
+
 			base.CastSkill();
-			if (enemyManager && !string.IsNullOrEmpty(childEnemyId))
-				enemyManager.SpawnFortressChildren(enemyPack, childEnemyId, spawnEffect);
+			enemyManager.SpawnFortressChildren(enemyPack, childEnemyId, spawnEffect);
 		}
 	}
 }

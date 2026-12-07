@@ -68,15 +68,8 @@ namespace AttackSystem.BulletEffect
 
 			foreach (EnemyPack enemy in affected)
 			{
-				if (!manager.IsActiveEnemy(enemy) || !frozen.Add(enemy))
-					continue;
-
-				enemy.enemy.transform.SetParent(null);
-				((Component)enemy.tmpHealth).transform.SetParent(manager.tmpFreezeHolder);
-				if (enemy.tmpShield != null)
-				{
-					((Component)enemy.tmpShield).transform.SetParent(manager.tmpFreezeHolder);
-				}
+				if (manager.IsActiveEnemy(enemy))
+					frozen.Add(enemy);
 			}
 
 			if (affected.Count > 0 && Application.isPlaying)
@@ -86,22 +79,12 @@ namespace AttackSystem.BulletEffect
 		public void Release(EnemyPack enemy)
 		{
 			RecycleOverlay(enemy);
-			Thaw(enemy);
+			frozen.Remove(enemy);
 		}
 
-		private void Thaw(EnemyPack enemy)
+		public bool IsFrozen(EnemyPack enemy)
 		{
-			if (!frozen.Remove(enemy))
-			{
-				return;
-			}
-
-			enemy.enemy.transform.SetParent(manager.enemyHolder);
-			((Component)enemy.tmpHealth).transform.SetParent(manager.tmpHolder);
-			if (enemy.tmpShield != null)
-			{
-				((Component)enemy.tmpShield).transform.SetParent(manager.tmpHolder);
-			}
+			return frozen.Contains(enemy);
 		}
 
 		private async UniTask ThawAfter(List<EnemyPack> enemies, float duration)
@@ -111,7 +94,7 @@ namespace AttackSystem.BulletEffect
 				return;
 
 			foreach (EnemyPack enemy in enemies)
-				Thaw(enemy);
+				frozen.Remove(enemy);
 		}
 
 		private async UniTask RecycleOverlayAfter(EnemyPack enemy, float duration)

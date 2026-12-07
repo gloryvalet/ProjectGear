@@ -13,6 +13,7 @@ namespace AttackSystem.Weapons
 		private EnemyManager enemyManager;
 
 		private float currentDuration;
+		protected override bool TracksStraightRay => false;
 
 		protected override bool PlayShot(Transform shotPosition)
 		{
@@ -32,6 +33,13 @@ namespace AttackSystem.Weapons
 				enemyManager.onEnemyDeadAction += OnEnemyDead;
 
 			return currentTarget;
+		}
+
+		protected override Transform FindAimTarget()
+		{
+			return isShooting && currentTarget
+				? currentTarget
+				: gamePlaySessionData?.FindNearestEnemy(transform.position);
 		}
 
 		private void UnsubscribeFromEnemyDeaths()
@@ -74,7 +82,7 @@ namespace AttackSystem.Weapons
 			if (!laserLine || !castEffect || !laserImpactEffect)
 				return;
 
-			if (!isShooting || !currentTarget || !currentTarget.gameObject.activeSelf ||
+			if (!isShooting || !currentTarget || !currentTarget.gameObject.activeInHierarchy ||
 				gamePlaySessionData?.isBattle != true || !currentBullet)
 			{
 				HideBeam();
@@ -82,15 +90,24 @@ namespace AttackSystem.Weapons
 			}
 
 			currentDuration -= Time.deltaTime;
+			Vector3 endpoint = currentTarget.position;
+
 			castEffect.gameObject.SetActive(true);
 			laserImpactEffect.SetActive(true);
 			laserLine.positionCount = 2;
-			laserLine.SetPosition(1, currentBullet.transform.position);
-			laserLine.SetPosition(0, castEffect.transform.position);
+			laserLine.SetPosition(1, endpoint);
+			UpdateBeamStart();
 
-			Vector3 endpoint = currentTarget.position;
-			currentBullet.transform.position = endpoint;
+			if (OwnsLaserBullet())
+				currentBullet.transform.position = endpoint;
 			laserImpactEffect.transform.position = endpoint;
+		}
+
+		protected override void FinishLaserDisplay()
+		{
+			base.FinishLaserDisplay();
+			UnsubscribeFromEnemyDeaths();
+			HideBeam();
 		}
 
 		private void HideBeam()

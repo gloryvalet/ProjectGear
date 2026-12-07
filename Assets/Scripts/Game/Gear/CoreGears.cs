@@ -44,6 +44,13 @@ namespace Gear
 
 		protected override void OnGearReady()
 		{
+			if (ZombieBattleArt.Gear(gearsRecord?.Id))
+			{
+				if (capyAnim)
+					capyAnim.gameObject.SetActive(false);
+				if (imgIcon && imgIcon.sprite)
+					imgIcon.gameObject.SetActive(true);
+			}
 			normalizedAngles = new List<float>();
 			if (targetAngles != null)
 			{

@@ -486,9 +486,10 @@ namespace AttackSystem
 				return;
 
 			var element = (DamageElement)bullet.DamageElement;
+			Vector3 position = bullet.Bullet.position;
 			if (bullet.CanPierce == 0)
 			{
-				PlayImpactEffect(bullet.ImpactEffect, bullet.Bullet.position);
+				PlayImpactEffect(bullet.ImpactEffect, position);
 				gamePlaySessionData.DespawnBullets(bulletIndex);
 				ClearHitsForBullet(bulletIndex);
 			}
@@ -498,7 +499,7 @@ namespace AttackSystem
 			int damage = bullet.Damage.DamageByCriticalRate(criticalRate, out bool isCritical);
 			if (bullet.DamageType == BulletData.AreaDamage)
 			{
-				enemyManager.TakeAoeDamage(bullet, bullet.Bullet.position, element);
+				enemyManager.TakeAoeDamage(bullet, position, element);
 				return;
 			}
 

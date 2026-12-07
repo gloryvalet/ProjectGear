@@ -125,7 +125,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &1243736805655561
 GameObject:
   serializedVersion: 6
@@ -143,7 +143,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &1061268324235159
 GameObject:
   serializedVersion: 6
@@ -522,7 +522,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.025, g: 0.041, b: 0.061, a: 0.75}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -613,8 +613,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8cd9b4c1edcf32d40896452a9b45bdd8, type: 2}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 2cdec10227bbe77ef751641e5736609b, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -668,14 +668,14 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   m_Material: {fileID: 0}
-  m_Color: {r: 0.058823533, g: 0.20784315, b: 0.38823533, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a581c31eb5cdf274c8e3d0929e78e632, type: 2}
+  m_Sprite: {fileID: 21300000, guid: d1acd2863786c0ccebc967cb67910f05, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -733,9 +733,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9e69764bd5a50294ea8c4d9d650d335a, type: 2}
+  m_Sprite: {fileID: 21300000, guid: d696fc1cff710ed78c0525f97b25621d, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -791,9 +791,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9d0025b06aacf22479a152545d6ba14a, type: 2}
+  m_Sprite: {fileID: 21300000, guid: d696fc1cff710ed78c0525f97b25621d, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -849,9 +849,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: dbafde8aa97e2d54eaad9454062e3413, type: 2}
+  m_Sprite: {fileID: 21300000, guid: d696fc1cff710ed78c0525f97b25621d, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1026,7 +1026,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: wipe out all hexa on screen and respawn!
+  m_text: Clear the street and revive!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1ee1be8a1169a054b8aadb09933bbfc6, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 5b2d86a47e6d3b94f9108ce9b0fc4bf4, type: 2}
@@ -1368,8 +1368,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 02dba471ff91b9b4caa388b12abda610, type: 2}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: b8b8c95d0ee0e7fd51cf23ff25ce6079, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1427,8 +1427,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d6a8ed785ac12f54a908abd4e421f29e, type: 2}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: d41d22156ca87c34fd25fb4e0bb061de, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1607,8 +1607,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 75f5bcce00c2f8144955ac6c96d8cb5d, type: 2}
-  m_Type: 0
+  m_Sprite: {fileID: 21300000, guid: 98c5ac8c1f7696ea8b18dd1b4235ed25, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4

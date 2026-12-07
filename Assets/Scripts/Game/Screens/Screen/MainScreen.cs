@@ -1,3 +1,4 @@
+using System.Linq;
 using Cysharp.Threading.Tasks;
 using Data;
 using Manager;
@@ -23,6 +24,10 @@ namespace Screens.Screen
 		[SerializeField] private Sprite hardLevelMarker;
 		[SerializeField] private Sprite easyLevelMarker;
 		[SerializeField] private Sprite insaneLevelMarker;
+		[SerializeField] private Sprite lockedLevelMarker;
+		[SerializeField] private Image mapRailFill;
+		[SerializeField] private Image mapBackground;
+		[SerializeField] private Color eliteMapTint = new Color32(255, 197, 169, 255);
 
 		public Sprite easyButtonIcon;
 
@@ -75,8 +80,6 @@ namespace Screens.Screen
 
 		public GameObject tutGamePlay;
 
-		public ParticleSystem bgParticle;
-
 		public Button btnTutIce;
 
 		public GameObject tutIce;
@@ -108,8 +111,6 @@ namespace Screens.Screen
 			CheckToActiveDailyDot();
 			CheckToActiveUpgradeDot();
 			UpdateLevelGatedButtons();
-			bgParticle.Stop();
-			bgParticle.Play();
 		}
 
 		private void UpdateLevelGatedButtons()
@@ -131,37 +132,66 @@ namespace Screens.Screen
 			if (imgButtonPlay)
 				imgButtonPlay.sprite = GetButtonSpriteByDifficulty(level.DifficultyType);
 			if (tmpLevel)
-				tmpLevel.text = $"State {level.Order}";
+				tmpLevel.text = $"PLAY · LEVEL {level.Order}";
 			if (tmpDifficulty)
 				tmpDifficulty.text = level.DifficultyType;
 
-			if (levelUIItems == null)
-				return;
-			for (int index = 0; index < levelUIItems.Length; index++)
-			{
-				if (levelUIItems[index])
-					InitLevelUI(level.Order + index, levelUIItems[index]);
-			}
+			RefreshLevelMap(level);
 		}
 
-		private void InitLevelUI(int order, MainLevelUIItem levelUIItem)
+		private void RefreshLevelMap(LevelRecord current)
 		{
-			LevelRecord level = GameDataManager.Instance.GetLevelByOrder(order);
-			if (level == null)
-			{
-				levelUIItem.gameObject.SetActive(false);
+			if (levelUIItems == null || levelUIItems.Length == 0 || !levelUIItems[0])
 				return;
-			}
 
-			levelUIItem.Setup(level);
-			if (levelUIItem.imgIcon)
-				levelUIItem.imgIcon.sprite = level.DifficultyType switch
+			var orderedLevels = GameDataManager.Instance.LevelData.data.OrderBy(level => level.Order).ToList();
+			int selectedIndex = orderedLevels.IndexOf(current);
+			int count = Mathf.Min(orderedLevels.Count, levelUIItems.Length);
+			int start = Mathf.Clamp(selectedIndex - count / 2, 0, orderedLevels.Count - count);
+			int nextRegularMarker = 1;
+			float activePosition = 0f;
+
+			for (int slot = 0; slot < count; slot++)
+			{
+				var level = orderedLevels[start + slot];
+				bool selected = level == current;
+				var marker = levelUIItems[selected ? 0 : nextRegularMarker++];
+				if (!marker)
+					continue;
+				marker.gameObject.SetActive(true);
+				marker.Setup(level);
+
+				float position = (slot + 0.5f) / count;
+				var markerRect = (RectTransform)marker.transform;
+				var layoutRect = selected ? (RectTransform)markerRect.parent : markerRect;
+				layoutRect.anchorMin = layoutRect.anchorMax = new Vector2(0.5f, position);
+				layoutRect.anchoredPosition = Vector2.zero;
+				float size = selected ? 191f : 154f;
+				layoutRect.sizeDelta = new Vector2(size, size);
+				if (selected)
+				{
+					activePosition = position;
+					markerRect.anchoredPosition = Vector2.zero;
+					markerRect.sizeDelta = new Vector2(168f, 168f);
+				}
+
+				if (!marker.imgIcon)
+					continue;
+				marker.imgIcon.sprite = level.Order > current.Order && lockedLevelMarker ? lockedLevelMarker : level.DifficultyType switch
 				{
 					"Normal" => normalLevelMarker,
 					"Hard" => hardLevelMarker,
-					"Insane" => insaneLevelMarker,
+					"Very Hard" or "Insane" => insaneLevelMarker,
 					_ => easyLevelMarker
 				};
+			}
+
+			for (int index = nextRegularMarker; index < levelUIItems.Length; index++)
+				if (levelUIItems[index])
+					levelUIItems[index].gameObject.SetActive(false);
+
+			if (mapRailFill)
+				mapRailFill.fillAmount = activePosition;
 		}
 
 		private void InitButtons()
@@ -283,6 +313,8 @@ namespace Screens.Screen
 			isElite = elite;
 			activeElite.SetActive(isElite);
 			activeNormal.SetActive(!isElite);
+			if (mapBackground)
+				mapBackground.color = isElite ? eliteMapTint : Color.white;
 		}
 
 		private void OnClickDailyQuest()

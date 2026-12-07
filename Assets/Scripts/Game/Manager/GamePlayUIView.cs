@@ -19,6 +19,9 @@ namespace Manager
 
 		public TextMeshProUGUI tmpRound;
 
+		[SerializeField] private TextMeshProUGUI tmpDifficulty;
+		[SerializeField] private Image difficultyIcon;
+
 		public Image imgLevelFill;
 
 		public TextMeshProUGUI tmpCoin;
@@ -70,6 +73,22 @@ namespace Manager
 		private float _displayedPower;
 
 		private Tweener _powerTween;
+
+		internal void SetDifficulty(string difficulty)
+		{
+			if (!tmpDifficulty)
+				return;
+
+			tmpDifficulty.text = difficulty?.ToUpperInvariant() ?? string.Empty;
+			tmpDifficulty.color = difficulty switch
+			{
+				"Hard" => new Color32(255, 120, 99, 255),
+				"Very Hard" or "Insane" => new Color32(255, 200, 92, 255),
+				_ => new Color32(196, 234, 255, 255)
+			};
+			if (difficultyIcon)
+				difficultyIcon.enabled = difficulty is "Hard" or "Very Hard" or "Insane";
+		}
 
 		public void ShowSellPrice(int? price)
 		{

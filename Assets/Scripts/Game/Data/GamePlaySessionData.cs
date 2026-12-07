@@ -250,7 +250,9 @@ namespace Data
 			if (Bullets == null || index < 0 || index >= Bullets.Length || Bullets[index] == null)
 				return;
 
-			Transform bullet = Bullets[index].Bullet;
+			var shot = Bullets[index];
+			Transform bullet = shot.Bullet;
+			shot.Bullet = null;
 			if (bullet)
 				bullet.gameObject.Despawn();
 			Bullets[index] = null;

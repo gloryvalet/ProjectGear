@@ -17,15 +17,33 @@ namespace Gear
 
 		public static GearsManager instance;
 
+		internal GearChainVisual ChainVisual { get; private set; }
+		private GearBoardGeometry boardGeometry;
+
 		private void Awake()
 		{
 			instance = this;
+			ChainVisual = new GearChainVisual(this);
+			boardGeometry = new GearBoardGeometry(this);
 			activeGears ??= new List<BaseGearsHolder>();
 			coreGears ??= new List<CoreGears>();
 		}
 
+		private void Start()
+		{
+			Canvas.ForceUpdateCanvases();
+			boardGeometry.Update();
+		}
+
+		private void LateUpdate()
+		{
+			boardGeometry.Update();
+			ChainVisual.Update();
+		}
+
 		private void OnDestroy()
 		{
+			ChainVisual.Dispose();
 			foreach (CoreGears core in coreGears)
 			{
 				if (core)
@@ -60,10 +78,13 @@ namespace Gear
 
 		private async void OnGearsActive(CoreGears coreGear, Direction direction)
 		{
-			FindActiveGears(coreGear.currentHolder, direction);
+			var start = coreGear.currentHolder;
 			await UniTask.DelayFrame(1, PlayerLoopTiming.Update);
-			if (this && coreGear)
-				ActiveAllGears(coreGear);
+			if (!this || !coreGear || !start || coreGear.currentHolder != start || start.gears != coreGear)
+				return;
+
+			FindActiveGears(start, direction, showPower: true);
+			ActiveAllGears(coreGear);
 		}
 
 		private void ActiveAllGears(CoreGears coreGear)
@@ -80,7 +101,7 @@ namespace Gear
 			}
 		}
 
-		public void FindActiveGears(BaseGearsHolder startGearHolder, Direction direction)
+		public void FindActiveGears(BaseGearsHolder startGearHolder, Direction direction, bool showPower = false)
 		{
 			activeGears.Clear();
 			if (!startGearHolder || !startGearHolder.IsAddGear ||
@@ -95,10 +116,10 @@ namespace Gear
 				case Direction.Top: row--; break;
 			}
 
-			DFS(startGearHolder, row, col);
+			DFS(startGearHolder, row, col, showPower, 0);
 		}
 
-		private void DFS(BaseGearsHolder startGearHolder, int r, int c)
+		private void DFS(BaseGearsHolder startGearHolder, int r, int c, bool showPower, int distance)
 		{
 			if (!IsValidCell(r, c))
 				return;
@@ -110,10 +131,12 @@ namespace Gear
 
 			activeGears.Add(holder);
 			holder.AddGearToRotateSystem(startGearHolder);
-			DFS(holder, r - 1, c);
-			DFS(holder, r + 1, c);
-			DFS(holder, r, c - 1);
-			DFS(holder, r, c + 1);
+			if (showPower)
+				ChainVisual.Power(startGearHolder.gears, holder.gears, distance);
+			DFS(holder, r - 1, c, showPower, distance + 1);
+			DFS(holder, r + 1, c, showPower, distance + 1);
+			DFS(holder, r, c - 1, showPower, distance + 1);
+			DFS(holder, r, c + 1, showPower, distance + 1);
 		}
 
 		private bool IsValidCell(int r, int c)

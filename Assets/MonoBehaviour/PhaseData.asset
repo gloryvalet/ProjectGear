@@ -978,7 +978,8 @@ MonoBehaviour:
     EliteEnemyPos:
     - {x: 45, y: 7}
     - {x: 40, y: 5}
-    BossEnemyPos: []
+    BossEnemyPos:
+    - {x: 42, y: 5}
   - Id: phase_10
     Enemys:
     - Id: enemy_1_4
@@ -1360,7 +1361,8 @@ MonoBehaviour:
     - {x: 37, y: 6}
     - {x: 29, y: 4}
     EliteEnemyPos: []
-    BossEnemyPos: []
+    BossEnemyPos:
+    - {x: 45, y: 2}
   - Id: phase_14
     Enemys:
     - Id: enemy_1_5
@@ -1520,7 +1522,8 @@ MonoBehaviour:
     - {x: 48, y: 7}
     - {x: 46, y: 5}
     - {x: 48, y: 3}
-    BossEnemyPos: []
+    BossEnemyPos:
+    - {x: 43, y: 8}
   - Id: phase_16
     Enemys:
     - Id: enemy_1_3
@@ -1969,6 +1972,7 @@ MonoBehaviour:
     - {x: 48, y: 7}
     BossEnemyPos:
     - {x: 46, y: 5}
+    - {x: 43, y: 2}
   - Id: phase_27
     Enemys:
     - Id: speed_normal

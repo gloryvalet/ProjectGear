@@ -27,7 +27,8 @@ namespace AttackSystem
 
 		protected int currentBulletIndex;
 
-		private Transform lastShotTarget;
+		protected Transform LastShotTarget { get; private set; }
+		internal float LastShotTime { get; private set; } = float.NegativeInfinity;
 
 		private GameManager tickManager;
 
@@ -69,6 +70,15 @@ namespace AttackSystem
 			int upgradeDamage = fragmentRecord == null ? 0 :
 				fragmentRecord.GetCurrentBaseStat(UserData.GetFragmentLevel(fragmentRecord.Id));
 			currentBulletIndex = gamePlaySessionData.SpawnBullets(projectile, target, weaponRecord, upgradeDamage, impactEffect);
+			if (currentBulletIndex < 0)
+			{
+				currentBullet.Despawn();
+				currentBullet = null;
+				return false;
+			}
+
+			LastShotTarget = target;
+			LastShotTime = Time.time;
 			Vector2 direction = target.position - projectile.position;
 			float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 90f;
 			projectile.rotation = Quaternion.Euler(0f, 0f, angle);
@@ -100,6 +110,16 @@ namespace AttackSystem
 		protected virtual Transform FindTargets()
 		{
 			return null;
+		}
+
+		internal Transform AimTarget()
+		{
+			return gamePlaySessionData?.isBattle == true ? FindAimTarget() : null;
+		}
+
+		protected virtual Transform FindAimTarget()
+		{
+			return FindTargets();
 		}
 
 		protected virtual void FindDirection()

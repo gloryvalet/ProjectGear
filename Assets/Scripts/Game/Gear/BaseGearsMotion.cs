@@ -202,6 +202,7 @@ namespace Gear
 		{
 			holder.AddGear(this);
 			OnDropSuccess(holder);
+			GearsManager.instance?.ChainVisual.Drop(this, merged: false);
 		}
 
 		protected virtual void OnDropSuccess(BaseGearsHolder holder)
@@ -286,6 +287,7 @@ namespace Gear
 				currentHolder?.RemoveGear(this);
 				holder.RemoveGear(replaced);
 				holder.AddGear(merged);
+				GearsManager.instance?.ChainVisual.Drop(merged, merged: true);
 
 				GamePlayManager.Instance?.gamePlayUIView?.ShowGearTip(sourceRecord.MergeTip, tipPosition);
 				manager.GameData.MergeCount++;

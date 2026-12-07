@@ -188,7 +188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5758ae6749f9e9287a2b0abf1b3a0fc, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  castEffect: {fileID: 0}
+  castEffect: {fileID: 198025901758691103}
   delay: 0
   icon: {fileID: 4044625135789424}
   duration: 5

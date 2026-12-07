@@ -1,3 +1,4 @@
+using Manager;
 using UnityEngine;
 
 namespace Gear
@@ -13,9 +14,17 @@ namespace Gear
 		protected override void AddPassive()
 		{
 			randomBuff = Random.Range(1, 5);
-			if (imgIcon && sprites != null && randomBuff <= sprites.Length)
+			string element = randomBuff switch
 			{
-				imgIcon.sprite = sprites[randomBuff - 1];
+				1 => "fire_element_gear",
+				2 => "ice_element_gear",
+				3 => "thunder_element_gear",
+				_ => "power_element_gear"
+			};
+			Sprite glyph = ZombieBattleArt.Glyph(element);
+			if (imgIcon && (glyph || (sprites != null && randomBuff <= sprites.Length)))
+			{
+				imgIcon.sprite = glyph ? glyph : sprites[randomBuff - 1];
 				imgIcon.SetNativeSize();
 			}
 

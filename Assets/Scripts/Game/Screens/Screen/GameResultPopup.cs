@@ -47,6 +47,11 @@ namespace Screens.Screen
 		{
 			gameDataManager = GameDataManager.Instance;
 			this.data = data;
+			foreach (GameRewardItem item in rewardItems)
+				item.Recycle();
+			rewardItems.Clear();
+			rewardRecords.Clear();
+			hasClaimed = false;
 			InitRewards();
 			InitButtons();
 			winPanel.SetActive(data.IsWin);
@@ -134,6 +139,8 @@ namespace Screens.Screen
 			GameManager.Instance.GoHomeScene();
 			foreach (GameRewardItem item in rewardItems)
 				item.Recycle();
+			rewardItems.Clear();
+			rewardRecords.Clear();
 		}
 	}
 }

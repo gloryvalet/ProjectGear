@@ -27,50 +27,79 @@ namespace Manager
 		public SpawnPosition spawnPosition;
 
 		private Dictionary<Vector2Int, PointPack> GridsDictionary = new Dictionary<Vector2Int, PointPack>();
+		private readonly HashSet<Vector2Int> occupiedVirtualCells = new HashSet<Vector2Int>();
 
 		public List<Vector2Int> GridsDictionary_GridsDictionary = new List<Vector2Int>();
 
 		public List<PointPack> GridsDictionary_PointPack = new List<PointPack>();
 
-		public List<PointPack> FindNearEmptyPoint(Vector2Int point, int findCount)
+		internal List<Vector2Int> FindNearEmptyCells(Vector2Int position, int count, float defenseY)
 		{
-			var result = new List<PointPack>();
-			if (findCount <= 0)
-				return result;
-
-			var center = GetPointPack(point);
-			if (center != null && !center.isFill)
-				result.Add(center);
-
-			for (int radius = 1; radius <= 29 && result.Count < findCount; radius++)
+			var result = new List<Vector2Int>(count);
+			AddAvailableCell(position);
+			for (int radius = 1; radius <= 29 && result.Count < count; radius++)
 			{
-				for (int row = -radius; row <= radius && result.Count < findCount; row++)
+				for (int row = -radius; row <= radius && result.Count < count; row++)
 				{
-					for (int column = -radius; column <= radius && result.Count < findCount; column++)
+					for (int column = -radius; column <= radius && result.Count < count; column++)
 					{
-						if (row == 0 && column == 0)
-							continue;
-						var candidate = GetPointPack(point.x + row, point.y + column);
-						if (candidate == null || candidate.isFill)
-							continue;
-						candidate.isFill = true;
-						result.Add(candidate);
+						if (Mathf.Abs(row) == radius || Mathf.Abs(column) == radius)
+							AddAvailableCell(position + new Vector2Int(row, column));
 					}
 				}
+			}
+
+			return result;
+
+			void AddAvailableCell(Vector2Int candidate)
+			{
+				if (result.Count >= count || IsOccupied(candidate) ||
+					!TryGetCellPosition(candidate, out Vector3 worldPosition) || worldPosition.y < defenseY)
+					return;
+
+				SetFill(candidate.x, candidate.y, true);
+				result.Add(candidate);
+			}
+		}
+
+		internal List<Vector2Int> FindFrontEmptyCells(Vector2Int position, float defenseY)
+		{
+			var result = new List<Vector2Int>(3);
+			for (int offset = -1; offset <= 1; offset++)
+			{
+				var candidate = position + new Vector2Int(1, offset);
+				if (!IsOccupied(candidate) && TryGetCellPosition(candidate, out Vector3 worldPosition) &&
+					worldPosition.y >= defenseY)
+					result.Add(candidate);
 			}
 			return result;
 		}
 
-		public List<PointPack> FindFrontEmptyPoint(Vector2Int point)
+		internal bool IsOccupied(Vector2Int position)
 		{
-			var result = new List<PointPack>(3);
-			for (int columnOffset = -1; columnOffset <= 1; columnOffset++)
+			return GetPointPack(position)?.isFill ?? occupiedVirtualCells.Contains(position);
+		}
+
+		internal bool TryGetCellPosition(Vector2Int position, out Vector3 worldPosition)
+		{
+			GameObject point = GetGrid(position.x, position.y);
+			if (point)
 			{
-				var candidate = GetPointPack(point.x + 1, point.y + columnOffset);
-				if (candidate != null)
-					result.Add(candidate);
+				worldPosition = point.transform.position;
+				return true;
 			}
-			return result;
+
+			GameObject top = GetGrid(0, position.y);
+			GameObject next = GetGrid(1, position.y);
+			if (top && next)
+			{
+				Vector3 origin = top.transform.position;
+				worldPosition = origin + (next.transform.position - origin) * position.x;
+				return true;
+			}
+
+			worldPosition = default;
+			return false;
 		}
 
 		public void GenerateGrid()
@@ -201,15 +230,19 @@ namespace Manager
 
 		public void SetFill(int row, int col, bool isFill)
 		{
-			PointPack point = GetPointPack(row, col);
+			var position = new Vector2Int(row, col);
+			PointPack point = GetPointPack(position);
 			if (point != null)
-			{
 				point.isFill = isFill;
-			}
+			else if (isFill && col >= 0 && col < columns)
+				occupiedVirtualCells.Add(position);
+			else
+				occupiedVirtualCells.Remove(position);
 		}
 
 		public void ResetAllGrid()
 		{
+			occupiedVirtualCells.Clear();
 			foreach (PointPack point in GridsDictionary.Values)
 			{
 				point.isFill = false;
@@ -243,9 +276,28 @@ namespace Manager
 			return null;
 		}
 
+		internal int GetRowAtPosition(Vector3 position, Vector2Int currentCell)
+		{
+			GameObject top = GetGrid(0, currentCell.y);
+			GameObject next = GetGrid(1, currentCell.y);
+			if (!top || !next)
+				return currentCell.x;
+
+			float topY = top.transform.position.y;
+			float rowDistance = topY - next.transform.position.y;
+			return Mathf.Approximately(rowDistance, 0f)
+				? currentCell.x
+				: Mathf.RoundToInt((topY - position.y) / rowDistance);
+		}
+
 		public void FillEnemy(Vector2Int position, int size)
 		{
-			FillEnemy(GetPointPack(position), size);
+			var pattern = GetPattern(size, position.y);
+			if (pattern == null)
+				return;
+
+			foreach (var (dx, dy) in pattern)
+				SetFill(position.x + dx, position.y + dy, true);
 		}
 
 		public void FillEnemy(PointPack startCell, int size)
@@ -255,27 +307,12 @@ namespace Manager
 				return;
 			}
 
-			var pattern = GetPattern(size, startCell.pos.x, startCell.pos.y);
-			if (pattern == null)
-			{
-				return;
-			}
-
-			foreach (var (dx, dy) in pattern)
-			{
-				PointPack point = GetPointPack(startCell.pos.x + dx, startCell.pos.y + dy);
-				if (point == null || point.isFill)
-				{
-					break;
-				}
-
-				point.isFill = true;
-			}
+			FillEnemy(startCell.pos, size);
 		}
 
 		public bool CheckPointAvailable(PointPack pointPack, int size)
 		{
-			var pattern = GetPattern(size, pointPack.pos.x, pointPack.pos.y);
+			var pattern = GetPattern(size, pointPack.pos.y);
 			if (pattern == null)
 			{
 				return false;
@@ -308,7 +345,7 @@ namespace Manager
 				return;
 			}
 
-			var pattern = GetPattern(size, pointPack.pos.x, pointPack.pos.y);
+			var pattern = GetPattern(size, pointPack.pos.y);
 			if (pattern == null)
 			{
 				return;
@@ -334,34 +371,36 @@ namespace Manager
 			pointPack.isFill = false;
 		}
 
-		private (int, int)[] GetPattern(int size, int x, int y)
+		private static readonly (int, int)[] SmallFootprint = new[] { (0, 0) };
+
+		private static readonly (int, int)[] MediumOddFootprint = new[] { (0, 0), (-1, 0), (-2, 0), (0, -1), (-1, -1), (0, 1), (-1, 1) };
+
+		private static readonly (int, int)[] MediumEvenFootprint = new[] { (0, 0), (-1, 0), (-2, 0), (-2, 1), (-2, -1), (-1, 1), (-1, -1) };
+
+		private static readonly (int, int)[] LargeOddFootprint = new[]
 		{
-			bool oddColumn = (y & 1) != 0;
-			switch (size)
+			(0, 0), (0, 1), (0, -1), (-1, 0), (-2, 0), (-3, 0), (-4, 0),
+			(-1, -1), (-2, -1), (-3, -1), (-1, 1), (-2, 1), (-3, 1),
+			(-1, -2), (-2, -2), (-3, -2), (-1, 2), (-2, 2), (-3, 2)
+		};
+
+		private static readonly (int, int)[] LargeEvenFootprint = new[]
+		{
+			(0, 0), (-1, 0), (-2, 0), (-3, 0), (-4, 0),
+			(-1, -1), (-2, -1), (-3, -1), (-4, -1), (-1, 1), (-2, 1), (-3, 1), (-4, 1),
+			(-1, -2), (-2, -2), (-3, -2), (-1, 2), (-2, 2), (-3, 2)
+		};
+
+		private static (int, int)[] GetPattern(int size, int column)
+		{
+			bool oddColumn = (column & 1) != 0;
+			return size switch
 			{
-				case 1:
-					return new[] { (0, 0) };
-				case 2 when oddColumn:
-					return new[] { (0, 0), (-1, 0), (-2, 0), (0, -1), (-1, -1), (0, 1), (-1, 1) };
-				case 2:
-					return new[] { (0, 0), (-1, 0), (-2, 0), (-2, 1), (-2, -1), (-1, 1), (-1, -1) };
-				case 3 when oddColumn:
-					return new[]
-					{
-						(0, 0), (0, 1), (0, -1), (-1, 0), (-2, 0), (-3, 0), (-4, 0),
-						(-1, -1), (-2, -1), (-3, -1), (-1, 1), (-2, 1), (-3, 1),
-						(-1, -2), (-2, -2), (-3, -2), (-1, 2), (-2, 2), (-3, 2)
-					};
-				case 3:
-					return new[]
-					{
-						(0, 0), (-1, 0), (-2, 0), (-3, 0), (-4, 0),
-						(-1, -1), (-2, -1), (-3, -1), (-4, -1), (-1, 1), (-2, 1), (-3, 1), (-4, 1),
-						(-1, -2), (-2, -2), (-3, -2), (-1, 2), (-2, 2), (-3, 2)
-					};
-				default:
-					return null;
-			}
+				1 => SmallFootprint,
+				2 => oddColumn ? MediumOddFootprint : MediumEvenFootprint,
+				3 => oddColumn ? LargeOddFootprint : LargeEvenFootprint,
+				_ => null
+			};
 		}
 
 		private (bool, bool) CheckAndFillCells(int baseRow, int baseCol, (int dx, int dy)[] pattern)

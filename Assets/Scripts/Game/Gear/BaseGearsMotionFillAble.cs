@@ -56,7 +56,7 @@ namespace Gear
 			if (!imgIcon)
 			{
 				for (int index = 0; index < activations; index++)
-					ActiveGearsFeature();
+					ActivateWithFeedback();
 				return;
 			}
 
@@ -72,7 +72,7 @@ namespace Gear
 				sequence.Append(imgIcon.DOFillAmount(1f, 0.3f));
 				sequence.AppendCallback(() =>
 				{
-					ActiveGearsFeature();
+					ActivateWithFeedback();
 					imgIcon.fillAmount = 0f;
 				});
 			}
@@ -80,6 +80,12 @@ namespace Gear
 			if (currentPower > 0f)
 				sequence.Append(imgIcon.DOFillAmount(currentPower / requirePower, 0.3f));
 			fillTween = sequence;
+		}
+
+		private void ActivateWithFeedback()
+		{
+			ActiveGearsFeature();
+			GearsManager.instance?.ChainVisual.Activate(this);
 		}
 
 		protected virtual void ActiveGearsFeature()

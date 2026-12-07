@@ -23,7 +23,7 @@ MonoBehaviour:
     SerializationNodes: []
   data:
   - Id: 1
-    Name: Defeat 10 monsters
+    Name: Defeat 10 zombies
     RewardCurrencyKey: Diamond
     RewardAmount: 10
     QuestType: EnemyKilled
@@ -47,7 +47,7 @@ MonoBehaviour:
     QuestType: UpgradeCount
     RequireAmount: 1
   - Id: 5
-    Name: Defeat 50 monsters
+    Name: Defeat 50 zombies
     RewardCurrencyKey: Diamond
     RewardAmount: 20
     QuestType: EnemyKilled
@@ -83,7 +83,7 @@ MonoBehaviour:
     QuestType: UserBoosterCount
     RequireAmount: 1
   - Id: 11
-    Name: Defeat 100 monsters
+    Name: Defeat 100 zombies
     RewardCurrencyKey: Diamond
     RewardAmount: 30
     QuestType: EnemyKilled
